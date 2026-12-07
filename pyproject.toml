@@ -1,7 +1,9 @@
 [project]
-name = "vn-teckmarket-radar"
+name = "vn-techmarket-radar"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.11"
-dependencies = []
+dependencies = [
+    "pre-commit>=4.7.0",
+]
