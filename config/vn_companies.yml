@@ -1,0 +1,24 @@
+greenhouse:
+  - company_name: Axon
+    board_token: axon
+  - company_name: NAVER Vietnam
+    board_token: navervietnam
+  - company_name: Go1 Vietnam
+    board_token: go1vn
+  - company_name: Agoda
+    board_token: agoda
+smartrecruiters:
+  - company_name: Bosch Group
+    company_id: BoschGroup
+  - company_name: KMS Technology
+    company_id: KMSTechnology
+  - company_name: SmartDev
+    company_id: SmartDev
+  - company_name: SmartOSC
+    company_id: SmartOSC
+  - company_name: Lecle Vietnam
+    company_id: LecleVietnam
+  - company_name: Arista Networks
+    company_id: AristaNetworks
+  - company_name: NFQ
+    company_id: NFQ

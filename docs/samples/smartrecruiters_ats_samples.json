@@ -1,0 +1,427 @@
+[
+    {
+        "id": "743999681869777",
+        "name": "Senior Frontend Developer",
+        "uuid": "ac144265-001d-4eb0-a7b6-8f4decc96732",
+        "jobAdId": "9633eb5e-bfae-4858-bb2b-b52bd4193708",
+        "defaultJobAd": true,
+        "refNumber": "REF34G",
+        "company": {
+            "identifier": "SmartOSC",
+            "name": "SmartOSC"
+        },
+        "releasedDate": "2019-01-10T04:27:36.000Z",
+        "location": {
+            "city": "Từ Liêm",
+            "region": "Hà Nội",
+            "country": "vn",
+            "address": "Phạm Hùng",
+            "remote": false,
+            "hybrid": false,
+            "fullLocation": "Từ Liêm, Hà Nội, Vietnam"
+        },
+        "industry": {
+            "id": "it_and_services",
+            "label": "Information Technology And Services"
+        },
+        "department": {},
+        "function": {
+            "id": "information_technology",
+            "label": "Information Technology"
+        },
+        "typeOfEmployment": {
+            "id": "permanent",
+            "label": "Full-time"
+        },
+        "experienceLevel": {
+            "id": "mid_senior_level",
+            "label": "Mid-Senior Level"
+        },
+        "customField": [
+            {
+                "fieldId": "58b7e8d0e4b0885c92cda079",
+                "fieldLabel": "Brands",
+                "valueId": "default",
+                "valueLabel": "SmartOSC"
+            },
+            {
+                "fieldId": "COUNTRY",
+                "fieldLabel": "Country/Region",
+                "valueId": "vn",
+                "valueLabel": "Vietnam"
+            }
+        ],
+        "visibility": "PUBLIC",
+        "ref": "https://api.smartrecruiters.com/v1/companies/SmartOSC/postings/743999681869777",
+        "language": {
+            "code": "en",
+            "label": "English",
+            "labelNative": "English (US)"
+        }
+    },
+    {
+        "id": "743999680129035",
+        "name": "Process Quality Assurance",
+        "uuid": "81e6ca76-b493-4d02-802b-454113e6af05",
+        "jobAdId": "6efa995d-a0e2-4698-a314-bf1366942ed5",
+        "defaultJobAd": true,
+        "refNumber": "REF33C",
+        "company": {
+            "identifier": "SmartOSC",
+            "name": "SmartOSC"
+        },
+        "releasedDate": "2018-12-03T04:17:48.000Z",
+        "location": {
+            "city": "Nam Từ Liêm",
+            "region": "Hà Nội",
+            "country": "vn",
+            "address": "Phạm Hùng",
+            "remote": false,
+            "hybrid": false,
+            "fullLocation": "Nam Từ Liêm, Hà Nội, Vietnam"
+        },
+        "industry": {
+            "id": "it_and_services",
+            "label": "Information Technology And Services"
+        },
+        "department": {},
+        "function": {
+            "id": "information_technology",
+            "label": "Information Technology"
+        },
+        "typeOfEmployment": {
+            "id": "permanent",
+            "label": "Full-time"
+        },
+        "experienceLevel": {
+            "id": "mid_senior_level",
+            "label": "Mid-Senior Level"
+        },
+        "customField": [
+            {
+                "fieldId": "58b7e8d0e4b0885c92cda079",
+                "fieldLabel": "Brands",
+                "valueId": "default",
+                "valueLabel": "SmartOSC"
+            },
+            {
+                "fieldId": "COUNTRY",
+                "fieldLabel": "Country/Region",
+                "valueId": "vn",
+                "valueLabel": "Vietnam"
+            }
+        ],
+        "visibility": "PUBLIC",
+        "ref": "https://api.smartrecruiters.com/v1/companies/SmartOSC/postings/743999680129035",
+        "language": {
+            "code": "en",
+            "label": "English",
+            "labelNative": "English (US)"
+        }
+    },
+    {
+        "id": "743999656755153",
+        "name": "Senior Sales Executive",
+        "uuid": "fb3c61b2-36bf-4e1a-8ddf-1264a79f7530",
+        "jobAdId": "c025fc2e-9f78-4657-bdf3-2ea3ac1efdb0",
+        "defaultJobAd": true,
+        "refNumber": "REF26Z",
+        "company": {
+            "identifier": "SmartOSC",
+            "name": "SmartOSC"
+        },
+        "releasedDate": "2017-07-31T04:30:27.000Z",
+        "location": {
+            "city": "Hanoi",
+            "region": "Hanoi",
+            "country": "vn",
+            "remote": false,
+            "hybrid": false,
+            "latitude": "21.0277644",
+            "longitude": "105.83415979999995",
+            "fullLocation": "Hanoi, Hanoi, Vietnam"
+        },
+        "industry": {
+            "id": "it_and_services",
+            "label": "Information Technology And Services"
+        },
+        "department": {},
+        "function": {
+            "id": "information_technology",
+            "label": "Information Technology"
+        },
+        "typeOfEmployment": {
+            "id": "permanent",
+            "label": "Full-time"
+        },
+        "experienceLevel": {
+            "id": "mid_senior_level",
+            "label": "Mid-Senior Level"
+        },
+        "customField": [
+            {
+                "fieldId": "58b7e8d0e4b0885c92cda079",
+                "fieldLabel": "Brands",
+                "valueId": "default",
+                "valueLabel": "SmartOSC"
+            },
+            {
+                "fieldId": "COUNTRY",
+                "fieldLabel": "Country/Region",
+                "valueId": "vn",
+                "valueLabel": "Vietnam"
+            }
+        ],
+        "visibility": "PUBLIC",
+        "ref": "https://api.smartrecruiters.com/v1/companies/SmartOSC/postings/743999656755153",
+        "language": {
+            "code": "en",
+            "label": "English",
+            "labelNative": "English (US)"
+        }
+    },
+    {
+        "id": "743999656528034",
+        "name": "Senior BrSE",
+        "uuid": "e10d58dd-3496-47c6-b347-0cfc0a2e33a9",
+        "jobAdId": "ea58ede0-5c03-460d-8a25-3adfb301170d",
+        "defaultJobAd": true,
+        "refNumber": "REF15A",
+        "company": {
+            "identifier": "SmartOSC",
+            "name": "SmartOSC"
+        },
+        "releasedDate": "2017-07-27T02:08:51.000Z",
+        "location": {
+            "city": "Hanoi",
+            "region": "Hanoi",
+            "country": "vn",
+            "remote": false,
+            "hybrid": false,
+            "latitude": "21.0277644",
+            "longitude": "105.83415979999995",
+            "fullLocation": "Hanoi, Hanoi, Vietnam"
+        },
+        "industry": {
+            "id": "it_and_services",
+            "label": "Information Technology And Services"
+        },
+        "department": {},
+        "function": {
+            "id": "information_technology",
+            "label": "Information Technology"
+        },
+        "typeOfEmployment": {
+            "id": "permanent",
+            "label": "Full-time"
+        },
+        "experienceLevel": {
+            "id": "mid_senior_level",
+            "label": "Mid-Senior Level"
+        },
+        "customField": [
+            {
+                "fieldId": "58b7e8d0e4b0885c92cda079",
+                "fieldLabel": "Brands",
+                "valueId": "default",
+                "valueLabel": "SmartOSC"
+            },
+            {
+                "fieldId": "COUNTRY",
+                "fieldLabel": "Country/Region",
+                "valueId": "vn",
+                "valueLabel": "Vietnam"
+            }
+        ],
+        "visibility": "PUBLIC",
+        "ref": "https://api.smartrecruiters.com/v1/companies/SmartOSC/postings/743999656528034",
+        "language": {
+            "code": "en",
+            "label": "English",
+            "labelNative": "English (US)"
+        }
+    },
+    {
+        "id": "106195595",
+        "name": "Senior Project Manager",
+        "uuid": "6a0ca1bc-89eb-47f6-ba61-7bf04d955152",
+        "jobAdId": "1dd49faa-151a-428d-8a17-7b9964ed94d3",
+        "defaultJobAd": true,
+        "refNumber": "REF14N",
+        "company": {
+            "identifier": "SmartOSC",
+            "name": "SmartOSC"
+        },
+        "releasedDate": "2017-01-20T04:17:56.000Z",
+        "location": {
+            "city": "Hanoi",
+            "region": "Hanoi",
+            "country": "vn",
+            "remote": false,
+            "hybrid": false,
+            "latitude": "21.0277644",
+            "longitude": "105.83415979999995",
+            "fullLocation": "Hanoi, Hanoi, Vietnam"
+        },
+        "industry": {
+            "id": "it_and_services",
+            "label": "Information Technology And Services"
+        },
+        "department": {},
+        "function": {
+            "id": "information_technology",
+            "label": "Information Technology"
+        },
+        "typeOfEmployment": {
+            "id": "permanent",
+            "label": "Full-time"
+        },
+        "experienceLevel": {
+            "id": "mid_senior_level",
+            "label": "Mid-Senior Level"
+        },
+        "customField": [
+            {
+                "fieldId": "58b7e8d0e4b0885c92cda079",
+                "fieldLabel": "Brands",
+                "valueId": "default",
+                "valueLabel": "SmartOSC"
+            },
+            {
+                "fieldId": "COUNTRY",
+                "fieldLabel": "Country/Region",
+                "valueId": "vn",
+                "valueLabel": "Vietnam"
+            }
+        ],
+        "visibility": "PUBLIC",
+        "ref": "https://api.smartrecruiters.com/v1/companies/SmartOSC/postings/106195595",
+        "language": {
+            "code": "en",
+            "label": "English",
+            "labelNative": "English (US)"
+        }
+    },
+    {
+        "id": "106195541",
+        "name": "Senior Frontend developer",
+        "uuid": "abbc800b-0bae-4d16-97e1-e91ac01f4e12",
+        "jobAdId": "18c3cf98-93da-41d6-af8f-68c285f40692",
+        "defaultJobAd": true,
+        "refNumber": "REF13K",
+        "company": {
+            "identifier": "SmartOSC",
+            "name": "SmartOSC"
+        },
+        "releasedDate": "2017-01-20T04:12:43.000Z",
+        "location": {
+            "city": "Hanoi",
+            "region": "Hanoi",
+            "country": "vn",
+            "remote": false,
+            "hybrid": false,
+            "latitude": "21.0277644",
+            "longitude": "105.83415979999995",
+            "fullLocation": "Hanoi, Hanoi, Vietnam"
+        },
+        "industry": {
+            "id": "it_and_services",
+            "label": "Information Technology And Services"
+        },
+        "department": {},
+        "function": {
+            "id": "information_technology",
+            "label": "Information Technology"
+        },
+        "typeOfEmployment": {
+            "id": "permanent",
+            "label": "Full-time"
+        },
+        "experienceLevel": {
+            "id": "mid_senior_level",
+            "label": "Mid-Senior Level"
+        },
+        "customField": [
+            {
+                "fieldId": "58b7e8d0e4b0885c92cda079",
+                "fieldLabel": "Brands",
+                "valueId": "default",
+                "valueLabel": "SmartOSC"
+            },
+            {
+                "fieldId": "COUNTRY",
+                "fieldLabel": "Country/Region",
+                "valueId": "vn",
+                "valueLabel": "Vietnam"
+            }
+        ],
+        "visibility": "PUBLIC",
+        "ref": "https://api.smartrecruiters.com/v1/companies/SmartOSC/postings/106195541",
+        "language": {
+            "code": "en",
+            "label": "English",
+            "labelNative": "English (US)"
+        }
+    },
+    {
+        "id": "90845842",
+        "name": "30 SENIOR PHP DEVELOPER - SALARY UP TO $2000",
+        "uuid": "2a34ac48-1fdc-4325-8120-901d56d7ea97",
+        "jobAdId": "6fa1ec98-b9cb-435c-b3c1-9fb2a106865c",
+        "defaultJobAd": true,
+        "refNumber": "REF2Q",
+        "company": {
+            "identifier": "SmartOSC",
+            "name": "SmartOSC"
+        },
+        "releasedDate": "2016-03-24T04:34:38.000Z",
+        "location": {
+            "city": "Ho Chi Minh City",
+            "region": "Ho Chi Minh",
+            "country": "vn",
+            "remote": false,
+            "hybrid": false,
+            "latitude": "10.8230989",
+            "longitude": "106.6296638",
+            "fullLocation": "Ho Chi Minh City, Ho Chi Minh, Vietnam"
+        },
+        "industry": {
+            "id": "it_and_services",
+            "label": "Information Technology And Services"
+        },
+        "department": {},
+        "function": {
+            "id": "information_technology",
+            "label": "Information Technology"
+        },
+        "typeOfEmployment": {
+            "id": "permanent",
+            "label": "Full-time"
+        },
+        "experienceLevel": {
+            "id": "mid_senior_level",
+            "label": "Mid-Senior Level"
+        },
+        "customField": [
+            {
+                "fieldId": "58b7e8d0e4b0885c92cda079",
+                "fieldLabel": "Brands",
+                "valueId": "default",
+                "valueLabel": "SmartOSC"
+            },
+            {
+                "fieldId": "COUNTRY",
+                "fieldLabel": "Country/Region",
+                "valueId": "vn",
+                "valueLabel": "Vietnam"
+            }
+        ],
+        "visibility": "PUBLIC",
+        "ref": "https://api.smartrecruiters.com/v1/companies/SmartOSC/postings/90845842",
+        "language": {
+            "code": "en",
+            "label": "English",
+            "labelNative": "English (US)"
+        }
+    }
+]
