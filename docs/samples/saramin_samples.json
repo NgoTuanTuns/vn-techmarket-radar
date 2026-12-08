@@ -1,0 +1,511 @@
+[
+    {
+        "id": 2148296,
+        "title": "IT Senior Staff",
+        "level": "paid",
+        "is_content_image": false,
+        "is_content_image_enabled": false,
+        "benefits_v2": [
+            {
+                "description": "<p style=\"text-align: justify;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif; font-size: 15px;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif;\"><strong>Benefits:</strong></span></span></p>\r\n<ul style=\"text-align: justify;\">\r\n<li style=\"text-align: justify;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif; font-size: 15px;\">13th month salary bonus</span></li>\r\n<li style=\"text-align: justify;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif; font-size: 15px;\">Company shuttle bus on routes: Bien Hoa, Long Thanh, Vung Tau</span></li>\r\n<li style=\"text-align: justify;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif; font-size: 15px;\">Seniority bonus and welfare for special occasions (weddings, funerals)</span></li>\r\n<li style=\"text-align: justify;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif; font-size: 15px;\">Bonuses for public holidays</span></li>\r\n<li style=\"text-align: justify;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif; font-size: 15px;\">Quarterly, annual team building activities</span></li>\r\n</ul>\r\n<p style=\"text-align: justify;\">&nbsp;</p>\r\n<p style=\"text-align: justify;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif; font-size: 15px;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif;\"><strong>Day off:</strong></span></span></p>\r\n<ul style=\"text-align: justify;\">\r\n<li style=\"text-align: justify;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif; font-size: 15px;\">12 annual leave days/ year</span></li>\r\n<li style=\"text-align: justify;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif; font-size: 15px;\">1 day paid leave off on the Company's Foundation Day</span></li>\r\n</ul>\r\n<p style=\"text-align: justify;\">&nbsp;</p>\r\n<p style=\"text-align: justify;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif; font-size: 15px;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif;\"><strong>Salary: </strong>Competitive</span></span></p>"
+            }
+        ],
+        "owned_id": 96939,
+        "company": {
+            "id": 96939,
+            "display_name": "CÔNG TY TNHH SEAH M&S VIỆT NAM",
+            "image_logo": "https://assets.saramin.vn/images/2026/07/06/TopDev-1783319361954_4847706357607824568_4847706357607824568_8bdae0a657d2b2deaab801a5b8a30d7c-1783319543.jpg",
+            "slug": "cong-ty-tnhh-seah-m-s-viet-nam",
+            "detail_url": "https://saramin.vn/nha-tuyen-dung/cong-ty-tnhh-seah-m-s-viet-nam-96939",
+            "tagline": "",
+            "company_size": "",
+            "addresses": {
+                "address_region_ids": [
+                    "79"
+                ],
+                "address_region_list": "Thành phố Hồ Chí Minh",
+                "address_region_array": [
+                    "Thành phố Hồ Chí Minh"
+                ],
+                "full_addresses": [
+                    "Lô F4, khu công nghiệp chuyên sâu Phú Mỹ 3, Phường Tân Phước, Thành phố Hồ Chí Minh"
+                ],
+                "sort_addresses": " Hồ Chí Minh",
+                "collection_addresses": [
+                    {
+                        "id": 209745,
+                        "ward": {
+                            "id": null,
+                            "value": null
+                        },
+                        "province": {
+                            "id": "79",
+                            "value": "Thành phố Hồ Chí Minh"
+                        },
+                        "district": {
+                            "id": null,
+                            "value": null
+                        },
+                        "postal_code": "700000",
+                        "full_address": "Lô F4, khu công nghiệp chuyên sâu Phú Mỹ 3, Phường Tân Phước, Thành phố Hồ Chí Minh",
+                        "latitude": null,
+                        "longitude": null,
+                        "street": "Lô F4, khu công nghiệp chuyên sâu Phú Mỹ 3, Phường Tân Phước"
+                    }
+                ],
+                "address_short_region_list": "Hồ Chí Minh"
+            },
+            "num_job_openings": 1,
+            "num_employees": "",
+            "image_cover": "https://assets.saramin.vn/images/2026/07/06/TopDev-934b94e02edc4996baa0c7c694d51904-1783319543.png",
+            "nationalities_str": "South-Korea",
+            "skills_ids": [],
+            "skills_str": "",
+            "skills_arr": [],
+            "industries_ids": [],
+            "industries_arr": [],
+            "industries_str": "",
+            "is_followed": false
+        },
+        "extra_skills": [],
+        "skills_str": "IT Support, Network, Quản lý hệ thống",
+        "skills_arr": [
+            "IT Support",
+            "Network",
+            "Quản lý hệ thống"
+        ],
+        "skills_ids": [
+            345,
+            1466,
+            12960
+        ],
+        "experiences_str": "1 năm",
+        "contract_types_str": "Fulltime",
+        "contract_types_ids": [
+            1622
+        ],
+        "job_types_str": "Trực tiếp",
+        "job_levels_str": "Chuyên viên",
+        "job_levels_arr": [
+            "Chuyên viên"
+        ],
+        "job_levels_ids": [
+            12506
+        ],
+        "addresses": {
+            "address_region_ids": [
+                "79"
+            ],
+            "address_region_array": [
+                "Thành phố Hồ Chí Minh"
+            ],
+            "collection_addresses": [
+                {
+                    "province": {
+                        "id": "79",
+                        "value": "Thành phố Hồ Chí Minh"
+                    },
+                    "street": "Lô F4, khu công nghiệp chuyên sâu Phú Mỹ 3, Phường Tân Phước",
+                    "district": {
+                        "id": null,
+                        "value": null
+                    },
+                    "latitude": null,
+                    "id": 209745,
+                    "ward": {
+                        "id": null,
+                        "value": null
+                    },
+                    "full_address": "Lô F4, khu công nghiệp chuyên sâu Phú Mỹ 3, Phường Tân Phước, Thành phố Hồ Chí Minh",
+                    "postal_code": "700000",
+                    "longitude": null
+                }
+            ],
+            "full_addresses": [
+                "Lô F4, khu công nghiệp chuyên sâu Phú Mỹ 3, Phường Tân Phước, Thành phố Hồ Chí Minh"
+            ],
+            "sort_addresses": " Hồ Chí Minh",
+            "address_region_list": "Thành phố Hồ Chí Minh"
+        },
+        "status_display": "Open",
+        "detail_url": "https://saramin.vn/viec-lam/it-senior-staff-cong-ty-tnhh-seah-m-s-viet-nam-2148296",
+        "job_url": "",
+        "slug": "it-senior-staff-cong-ty-tnhh-seah-m-s-viet-nam",
+        "salary": {
+            "min_estimate": "0",
+            "currency_estimate": "VND",
+            "unit": "MONTH",
+            "min": "*",
+            "max": "*",
+            "min_filter": 0,
+            "is_negotiable": "1",
+            "currency": "VND",
+            "max_filter": 0,
+            "value": "",
+            "max_estimate": "0"
+        },
+        "features": [],
+        "is_free": false,
+        "is_basic": false,
+        "is_basic_plus": false,
+        "is_distinction": true,
+        "is_salary_visible": false,
+        "expires": {
+            "date": "25-12-2026",
+            "datetime": "00:00:00 25-12-2026",
+            "since": "2 tuần tới"
+        },
+        "published": {
+            "date": "25-11-2026",
+            "datetime": "00:00:00 25-11-2026",
+            "since": "1 tuần trước"
+        },
+        "refreshed": {
+            "date": "05-12-2026",
+            "datetime": "02:00:17 05-12-2026",
+            "since": "2 ngày trước"
+        },
+        "applied": null,
+        "candidate": null,
+        "is_applied": false,
+        "is_followed": false,
+        "is_blacklisted": false,
+        "recalled_at": null,
+        "is_remove_cv": false,
+        "is_viewed": false,
+        "responsibilities_original": "<ul>\r\n<li style=\"text-align: justify;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif; font-size: 15px;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif;\">Provide user support for PCs, printers, software, and network at site and office.</span></span></li>\r\n<li style=\"text-align: justify;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif; font-size: 15px;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif;\">Install, configure, and maintain IT systems (Email, PCs, software, devices, LAN, Wi-Fi, Internet).</span></span></li>\r\n<li style=\"text-align: justify;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif; font-size: 15px;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif;\">Manage and maintain Server, SAP/ERP systems, including backup and disaster recovery.</span></span></li>\r\n<li style=\"text-align: justify;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif; font-size: 15px;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif;\">Manage CCTV systems and related network/infrastructure.</span></span></li>\r\n<li style=\"text-align: justify;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif; font-size: 15px;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif;\">Support server systems, backup, and data recovery processes.</span></span></li>\r\n</ul>",
+        "requirements_original": "<p style=\"text-align: justify;\"><strong><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif; font-size: 15px;\">1. Education:</span></strong></p>\r\n<ul>\r\n<li style=\"text-align: justify;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif; font-size: 15px;\">University degree or above in Information Technology, Computer Science, or related field.</span></li>\r\n</ul>\r\n<p style=\"text-align: justify;\">&nbsp;</p>\r\n<p style=\"text-align: justify;\"><strong><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif; font-size: 15px;\">2. Experience:</span></strong></p>\r\n<ul>\r\n<li style=\"text-align: justify;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif; font-size: 15px;\">Minimum 1 years of experience in IT support or system administration.</span></li>\r\n<li style=\"text-align: justify;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif; font-size: 15px;\">Experience in manufacturing or factory environments is preferred.</span></li>\r\n<li style=\"text-align: justify;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif; font-size: 15px;\">Experience working with VPN systems and enterprise systems (SAP/ERP).</span></li>\r\n</ul>\r\n<p style=\"text-align: justify;\">&nbsp;</p>\r\n<p style=\"text-align: justify;\"><strong><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif; font-size: 15px;\">3. Knowledge:</span></strong></p>\r\n<ul>\r\n<li style=\"text-align: justify;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif; font-size: 15px;\">Knowledge of computer hardware and Windows operating systems.</span></li>\r\n<li style=\"text-align: justify;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif; font-size: 15px;\">Understanding of network systems (LAN/WAN/TCP/IP).</span></li>\r\n<li style=\"text-align: justify;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif; font-size: 15px;\">Knowledge of VPN, server systems, and data backup.</span></li>\r\n<li style=\"text-align: justify;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif; font-size: 15px;\">Basic knowledge of SAP/ERP and cybersecurity.</span></li>\r\n</ul>\r\n<p style=\"text-align: justify;\">&nbsp;</p>\r\n<p style=\"text-align: justify;\"><strong><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif; font-size: 15px;\">4. Skills:</span></strong></p>\r\n<ul>\r\n<li style=\"text-align: justify;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif; font-size: 15px;\">Strong troubleshooting and problem-solving skills.</span></li>\r\n<li style=\"text-align: justify;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif; font-size: 15px;\">Good communication and user support skills.</span></li>\r\n<li style=\"text-align: justify;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif; font-size: 15px;\">Ability to work independently and under pressure.</span></li>\r\n<li style=\"text-align: justify;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif; font-size: 15px;\">Good time management skills.</span></li>\r\n<li style=\"text-align: justify;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif; font-size: 15px;\">Attitude: Integrity, Innovation, growth mindset.</span></li>\r\n<li style=\"text-align: justify;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif; font-size: 15px;\">Good English communication skills (written and spoken)</span></li>\r\n</ul>\r\n<p style=\"text-align: justify;\">&nbsp;</p>\r\n<p style=\"text-align: justify;\"><strong><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif; font-size: 15px;\">5. Địa điểm l&agrave;m việc: </span></strong></p>\r\n<ul>\r\n<li style=\"text-align: justify;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif; font-size: 15px;\">L&ocirc; F4, KCN Chuy&ecirc;n s&acirc;u Ph&uacute; Mỹ 3, Phường T&acirc;n Phước, Tp.HCM (địa chỉ cũ: tỉnh BRVT)</span></li>\r\n</ul>\r\n<p style=\"text-align: justify;\">&nbsp;</p>\r\n<p style=\"text-align: justify;\"><strong><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif; font-size: 15px;\">6. Th&ocirc;ng tin kh&aacute;c</span></strong></p>\r\n<ul>\r\n<li style=\"text-align: justify;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif; font-size: 15px;\">Bằng cấp: Đại học</span></li>\r\n<li style=\"text-align: justify;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif; font-size: 15px;\">Giới t&iacute;nh: Nam</span></li>\r\n<li style=\"text-align: justify;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif; font-size: 15px;\">Độ tuổi: 25 - 35</span></li>\r\n<li style=\"text-align: justify;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif; font-size: 15px;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif;\">Thời gian l&agrave;m việc:8:30 - 17:30, Mon-Fri (Sat is every other week)</span></span></li>\r\n</ul>",
+        "benefits_original": [
+            {
+                "icon": null,
+                "value": "<p style=\"text-align: justify;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif; font-size: 15px;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif;\"><strong>Benefits:</strong></span></span></p>\r\n<ul style=\"text-align: justify;\">\r\n<li style=\"text-align: justify;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif; font-size: 15px;\">13th month salary bonus</span></li>\r\n<li style=\"text-align: justify;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif; font-size: 15px;\">Company shuttle bus on routes: Bien Hoa, Long Thanh, Vung Tau</span></li>\r\n<li style=\"text-align: justify;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif; font-size: 15px;\">Seniority bonus and welfare for special occasions (weddings, funerals)</span></li>\r\n<li style=\"text-align: justify;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif; font-size: 15px;\">Bonuses for public holidays</span></li>\r\n<li style=\"text-align: justify;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif; font-size: 15px;\">Quarterly, annual team building activities</span></li>\r\n</ul>\r\n<p style=\"text-align: justify;\">&nbsp;</p>\r\n<p style=\"text-align: justify;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif; font-size: 15px;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif;\"><strong>Day off:</strong></span></span></p>\r\n<ul style=\"text-align: justify;\">\r\n<li style=\"text-align: justify;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif; font-size: 15px;\">12 annual leave days/ year</span></li>\r\n<li style=\"text-align: justify;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif; font-size: 15px;\">1 day paid leave off on the Company's Foundation Day</span></li>\r\n</ul>\r\n<p style=\"text-align: justify;\">&nbsp;</p>\r\n<p style=\"text-align: justify;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif; font-size: 15px;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif;\"><strong>Salary: </strong>Competitive</span></span></p>"
+            }
+        ],
+        "recruitment_process_original": [],
+        "job_category_id": 1,
+        "promotions": []
+    },
+    {
+        "id": 2143438,
+        "title": "NHÂN VIÊN TRIỂN KHAI BẢO TRÌ PHẦN MỀM",
+        "level": "paid",
+        "is_content_image": false,
+        "is_content_image_enabled": false,
+        "benefits_v2": [
+            {
+                "description": "<p style=\"text-align: justify;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif; font-size: 15px;\"><strong><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif;\">CHẾ ĐỘ LƯƠNG + THƯỞNG:</span></strong></span></p>\r\n<ul style=\"text-align: justify;\">\r\n<li style=\"text-align: justify;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif; font-size: 15px;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif;\">Lương th&aacute;ng : 6 &ndash; 7 triệu + Thưởng</span></span></li>\r\n<li style=\"text-align: justify;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif; font-size: 15px;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif;\">L&agrave;m việc 7h/ng&agrave;y, nghỉ trưa 2 tiếng, 16h30 tan l&agrave;m&nbsp;</span></span></li>\r\n<li style=\"text-align: justify;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif; font-size: 15px;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif;\">C&aacute;c loại thưởng: Thưởng năm, thưởng c&aacute;c ng&agrave;y lễ tết, thưởng lương th&aacute;ng 13, thưởng nghỉ m&aacute;t h&agrave;ng năm &hellip;</span></span></li>\r\n<li style=\"text-align: justify;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif; font-size: 15px;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif;\">Chế độ c&ocirc;ng t&aacute;c ph&iacute;: Được phụ cấp tiền xăng, tiền nh&agrave; nghỉ, tiền ti&ecirc;u x&agrave;i&hellip;</span></span></li>\r\n<li style=\"text-align: justify;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif; font-size: 15px;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif;\">BHXH, BHYT, BHTN theo quy định của Nh&agrave; nước</span></span></li>\r\n</ul>\r\n<p style=\"text-align: justify;\">&nbsp;</p>\r\n<p style=\"text-align: justify;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif; font-size: 15px;\"><strong><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif;\">CHẾ ĐỘ Đ&Agrave;O TẠO:</span></strong></span></p>\r\n<ul style=\"text-align: justify;\">\r\n<li style=\"text-align: justify;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif; font-size: 15px;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif;\">Kỹ năng giao tiếp, thuyết phục kh&aacute;ch h&agrave;ng, nghiệp vụ phần mềm.</span></span></li>\r\n<li style=\"text-align: justify;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif; font-size: 15px;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif;\">C&aacute;c nghiệp vụ quản l&yacute; (t&agrave;i ch&iacute;nh kế to&aacute;n, quản trị doanh nghiệp, h&agrave;nh ch&iacute;nh c&ocirc;ng, quản l&yacute; trường học, quản l&yacute; bệnh viện...).</span></span></li>\r\n<li style=\"text-align: justify;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif; font-size: 15px;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif;\">Ứng dụng phần mềm trong c&ocirc;ng t&aacute;c quản l&yacute; trong c&aacute;c lĩnh vực c&ocirc;ng nghệ th&ocirc;ng tin.</span></span></li>\r\n<li style=\"text-align: justify;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif; font-size: 15px;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif;\">Tin học.</span></span></li>\r\n</ul>\r\n<p style=\"text-align: justify;\">&nbsp;</p>\r\n<p style=\"text-align: justify;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif; font-size: 15px;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif;\"><strong>Địa chỉ:</strong> 36 Dương Hiến Quyền, Phường Bắc Nha Trang, Tỉnh Kh&aacute;nh H&ograve;a</span></span></p>"
+            }
+        ],
+        "owned_id": 96268,
+        "company": {
+            "id": 96268,
+            "display_name": "CHI NHÁNH CÔNG TY TNHH PHÁT TRIỂN VÀ CHUYỂN GIAO PHẦN MỀM",
+            "image_logo": "https://assets.saramin.vn/images/2025/11/12/TopDev-TopDev-68ec2cfb0d45257a90159f1f575e5fa5-1762847733-1762933276.png",
+            "slug": "chi-nhanh-cong-ty-tnhh-phat-trien-va-chuyen-giao-phan-mem",
+            "detail_url": "https://saramin.vn/nha-tuyen-dung/chi-nhanh-cong-ty-tnhh-phat-trien-va-chuyen-giao-phan-mem-96268",
+            "tagline": "Công ty DTSoft",
+            "company_size": "100-499",
+            "addresses": {
+                "address_region_ids": [
+                    "79",
+                    "01",
+                    "56",
+                    "92",
+                    "48",
+                    "01"
+                ],
+                "address_region_list": "Thành phố Hồ Chí Minh, Thành phố Hà Nội, Tỉnh Khánh Hòa, Thành phố Cần Thơ, Thành phố Đà Nẵng, Thành phố Hà Nội",
+                "address_region_array": [
+                    "Thành phố Hồ Chí Minh",
+                    "Thành phố Hà Nội",
+                    "Tỉnh Khánh Hòa",
+                    "Thành phố Cần Thơ",
+                    "Thành phố Đà Nẵng",
+                    "Thành phố Hà Nội"
+                ],
+                "full_addresses": [
+                    "Số 49/3 Đường TX38, Phường Thới An, Thành phố Hồ Chí Minh",
+                    "Số 49/203, Kim Ngưu. P. Vĩnh Tuy, Thành phố Hà Nội, Thành phố Hà Nội",
+                    "Số 36 Dương Hiến Quyền, Phường Bắc Nha Trang, Tỉnh Khánh Hòa",
+                    "Số 84/28 Đường Cách Mạng Tháng 8, Phường Cái Khế, Thành phố Cần Thơ",
+                    "Số 08 Đường Tân Thái 2, Phường Sơn Trà, Thành phố Đà Nẵng",
+                    "Thôn 4, Xã Thanh Trì, Thành phố Hà Nội"
+                ],
+                "sort_addresses": "Hồ Chí Minh - Hà Nội - Khánh Hòa - Cần Thơ - Đà Nẵng - Hà Nội",
+                "collection_addresses": [
+                    {
+                        "id": 208666,
+                        "ward": {
+                            "id": null,
+                            "value": null
+                        },
+                        "province": {
+                            "id": "79",
+                            "value": "Thành phố Hồ Chí Minh"
+                        },
+                        "district": {
+                            "id": null,
+                            "value": null
+                        },
+                        "postal_code": "700000",
+                        "full_address": "Số 49/3 Đường TX38, Phường Thới An, Thành phố Hồ Chí Minh",
+                        "latitude": null,
+                        "longitude": null,
+                        "street": "Số 49/3 Đường TX38, Phường Thới An"
+                    },
+                    {
+                        "id": 208667,
+                        "ward": {
+                            "id": null,
+                            "value": null
+                        },
+                        "province": {
+                            "id": "01",
+                            "value": "Thành phố Hà Nội"
+                        },
+                        "district": {
+                            "id": null,
+                            "value": null
+                        },
+                        "postal_code": "650000",
+                        "full_address": "Số 49/203, Kim Ngưu. P. Vĩnh Tuy, Thành phố Hà Nội, Thành phố Hà Nội",
+                        "latitude": null,
+                        "longitude": null,
+                        "street": "Số 49/203, Kim Ngưu. P. Vĩnh Tuy, Thành phố Hà Nội"
+                    },
+                    {
+                        "id": 208690,
+                        "ward": {
+                            "id": null,
+                            "value": null
+                        },
+                        "province": {
+                            "id": "56",
+                            "value": "Tỉnh Khánh Hòa"
+                        },
+                        "district": {
+                            "id": null,
+                            "value": null
+                        },
+                        "postal_code": "650000",
+                        "full_address": "Số 36 Dương Hiến Quyền, Phường Bắc Nha Trang, Tỉnh Khánh Hòa",
+                        "latitude": null,
+                        "longitude": null,
+                        "street": "Số 36 Dương Hiến Quyền, Phường Bắc Nha Trang"
+                    },
+                    {
+                        "id": 208691,
+                        "ward": {
+                            "id": null,
+                            "value": null
+                        },
+                        "province": {
+                            "id": "92",
+                            "value": "Thành phố Cần Thơ"
+                        },
+                        "district": {
+                            "id": null,
+                            "value": null
+                        },
+                        "postal_code": "900000",
+                        "full_address": "Số 84/28 Đường Cách Mạng Tháng 8, Phường Cái Khế, Thành phố Cần Thơ",
+                        "latitude": null,
+                        "longitude": null,
+                        "street": "Số 84/28 Đường Cách Mạng Tháng 8, Phường Cái Khế"
+                    },
+                    {
+                        "id": 208692,
+                        "ward": {
+                            "id": null,
+                            "value": null
+                        },
+                        "province": {
+                            "id": "48",
+                            "value": "Thành phố Đà Nẵng"
+                        },
+                        "district": {
+                            "id": null,
+                            "value": null
+                        },
+                        "postal_code": "550000",
+                        "full_address": "Số 08 Đường Tân Thái 2, Phường Sơn Trà, Thành phố Đà Nẵng",
+                        "latitude": null,
+                        "longitude": null,
+                        "street": "Số 08 Đường Tân Thái 2, Phường Sơn Trà"
+                    },
+                    {
+                        "id": 208693,
+                        "ward": {
+                            "id": null,
+                            "value": null
+                        },
+                        "province": {
+                            "id": "01",
+                            "value": "Thành phố Hà Nội"
+                        },
+                        "district": {
+                            "id": null,
+                            "value": null
+                        },
+                        "postal_code": "100000",
+                        "full_address": "Thôn 4, Xã Thanh Trì, Thành phố Hà Nội",
+                        "latitude": null,
+                        "longitude": null,
+                        "street": "Thôn 4, Xã Thanh Trì"
+                    }
+                ],
+                "address_short_region_list": "Hồ Chí Minh, Hà Nội, Khánh Hòa, Cần Thơ, Đà Nẵng, Hà Nội"
+            },
+            "num_job_openings": 1,
+            "num_employees": "4282",
+            "image_cover": "https://assets.saramin.vn/images/2025/11/13/TopDev-DDerrXm0411K0sYr-1763004028.png",
+            "nationalities_str": "Vietnam",
+            "skills_ids": [
+                99,
+                353,
+                8157,
+                8706,
+                1510,
+                7367
+            ],
+            "skills_str": "SQL Server, HTML & CSS, ASP.NET MVC, Restful Api, .NET Core, React",
+            "skills_arr": [
+                "SQL Server",
+                "HTML & CSS",
+                "ASP.NET MVC",
+                "Restful Api",
+                ".NET Core",
+                "React"
+            ],
+            "industries_ids": [
+                3939,
+                3954,
+                8343
+            ],
+            "industries_arr": [
+                "Phần Mềm",
+                "Gia công phần mềm",
+                "Triển Khai Phần Mềm"
+            ],
+            "industries_str": "Phần Mềm, Gia công phần mềm, Triển Khai Phần Mềm",
+            "is_followed": false
+        },
+        "extra_skills": [],
+        "skills_str": "IT Support, Triển Khai Phần Mềm, Hardware",
+        "skills_arr": [
+            "IT Support",
+            "Triển Khai Phần Mềm",
+            "Hardware"
+        ],
+        "skills_ids": [
+            345,
+            7966,
+            11163
+        ],
+        "experiences_str": "Không yêu cầu",
+        "contract_types_str": "Fulltime",
+        "contract_types_ids": [
+            1622
+        ],
+        "job_types_str": "Trực tiếp",
+        "job_levels_str": "Nhân viên",
+        "job_levels_arr": [
+            "Nhân viên"
+        ],
+        "job_levels_ids": [
+            1617
+        ],
+        "addresses": {
+            "address_region_ids": [
+                "56"
+            ],
+            "address_region_array": [
+                "Tỉnh Khánh Hòa"
+            ],
+            "collection_addresses": [
+                {
+                    "province": {
+                        "id": "56",
+                        "value": "Tỉnh Khánh Hòa"
+                    },
+                    "street": "Số 36 Dương Hiến Quyền, Phường Bắc Nha Trang",
+                    "district": {
+                        "id": null,
+                        "value": null
+                    },
+                    "latitude": null,
+                    "id": 208690,
+                    "ward": {
+                        "id": null,
+                        "value": null
+                    },
+                    "full_address": "Số 36 Dương Hiến Quyền, Phường Bắc Nha Trang, Tỉnh Khánh Hòa",
+                    "postal_code": "650000",
+                    "longitude": null
+                }
+            ],
+            "full_addresses": [
+                "Số 36 Dương Hiến Quyền, Phường Bắc Nha Trang, Tỉnh Khánh Hòa"
+            ],
+            "sort_addresses": " Khánh Hòa",
+            "address_region_list": "Tỉnh Khánh Hòa"
+        },
+        "status_display": "Open",
+        "detail_url": "https://saramin.vn/viec-lam/nhan-vien-trien-khai-bao-tri-phan-mem-chi-nhanh-cong-ty-tnhh-phat-trien-va-chuyen-giao-phan-mem-2143438",
+        "job_url": "",
+        "slug": "nhan-vien-trien-khai-bao-tri-phan-mem-chi-nhanh-cong-ty-tnhh-phat-trien-va-chuyen-giao-phan-mem",
+        "salary": {
+            "min_estimate": 0,
+            "currency_estimate": "VND",
+            "unit": "MONTH",
+            "min": "6******",
+            "max": "7******",
+            "min_filter": 6000000,
+            "is_negotiable": "0",
+            "currency": "VND",
+            "max_filter": 7000000,
+            "value": "6****** - 7****** VND",
+            "max_estimate": 0
+        },
+        "features": [],
+        "is_free": false,
+        "is_basic": false,
+        "is_basic_plus": false,
+        "is_distinction": true,
+        "is_salary_visible": false,
+        "expires": {
+            "date": "07-12-2026",
+            "datetime": "00:00:00 07-12-2026",
+            "since": "16 giờ trước"
+        },
+        "published": {
+            "date": "03-11-2026",
+            "datetime": "00:00:00 03-11-2026",
+            "since": "1 tháng trước"
+        },
+        "refreshed": {
+            "date": "03-12-2026",
+            "datetime": "02:01:59 03-12-2026",
+            "since": "4 ngày trước"
+        },
+        "applied": null,
+        "candidate": null,
+        "is_applied": false,
+        "is_followed": false,
+        "is_blacklisted": false,
+        "recalled_at": null,
+        "is_remove_cv": false,
+        "is_viewed": false,
+        "responsibilities_original": "<ul>\r\n<li style=\"text-align: justify;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif; font-size: 15px;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif;\">Triển khai v&agrave; c&agrave;i đặt phần mềm, hướng dẫn kh&aacute;ch h&agrave;ng sử dụng&nbsp;</span></span></li>\r\n<li style=\"text-align: justify;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif; font-size: 15px;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif;\">Hỗ trợ kh&aacute;ch h&agrave;ng vận h&agrave;nh phần mềm từ xa qua Internet (Team viewer, Skype), điện thoại hoặc trực tiếp tại cơ quan kh&aacute;ch h&agrave;ng.</span></span></li>\r\n<li style=\"text-align: justify;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif; font-size: 15px;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif;\">Li&ecirc;n hệ kh&aacute;ch h&agrave;ng để hỗ trợ hoặc giao dịch kinh doanh.</span></span></li>\r\n<li style=\"text-align: justify;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif; font-size: 15px;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif;\">Chi tiết trao đổi khi phỏng vấn</span></span></li>\r\n</ul>",
+        "requirements_original": "<ul>\r\n<li style=\"text-align: justify;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif; font-size: 15px;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif;\">Tốt nghiệp Trung cấp trở l&ecirc;n ng&agrave;nh CNTT, kế to&aacute;n t&agrave;i ch&iacute;nh hoặc QTKD.</span></span></li>\r\n<li style=\"text-align: justify;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif; font-size: 15px;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif;\">Kỹ năng giao tiếp tốt, ham học hỏi; c&oacute; khả năng thuyết phục kh&aacute;ch h&agrave;ng.</span></span></li>\r\n<li style=\"text-align: justify;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif; font-size: 15px;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif;\">C&oacute; kinh nghiệm về hỗ trợ kỹ thuật, chăm s&oacute;c kh&aacute;ch h&agrave;ng l&agrave; lợi thế.</span></span></li>\r\n<li style=\"text-align: justify;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif; font-size: 15px;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif;\">Sử dụng th&agrave;nh thạo vi t&iacute;nh văn ph&ograve;ng, Internet...</span></span></li>\r\n<li style=\"text-align: justify;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif; font-size: 15px;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif;\">C&oacute; tinh thần tr&aacute;ch nhiệm cao.</span></span></li>\r\n</ul>",
+        "benefits_original": [
+            {
+                "icon": null,
+                "value": "<p style=\"text-align: justify;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif; font-size: 15px;\"><strong><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif;\">CHẾ ĐỘ LƯƠNG + THƯỞNG:</span></strong></span></p>\r\n<ul style=\"text-align: justify;\">\r\n<li style=\"text-align: justify;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif; font-size: 15px;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif;\">Lương th&aacute;ng : 6 &ndash; 7 triệu + Thưởng</span></span></li>\r\n<li style=\"text-align: justify;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif; font-size: 15px;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif;\">L&agrave;m việc 7h/ng&agrave;y, nghỉ trưa 2 tiếng, 16h30 tan l&agrave;m&nbsp;</span></span></li>\r\n<li style=\"text-align: justify;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif; font-size: 15px;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif;\">C&aacute;c loại thưởng: Thưởng năm, thưởng c&aacute;c ng&agrave;y lễ tết, thưởng lương th&aacute;ng 13, thưởng nghỉ m&aacute;t h&agrave;ng năm &hellip;</span></span></li>\r\n<li style=\"text-align: justify;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif; font-size: 15px;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif;\">Chế độ c&ocirc;ng t&aacute;c ph&iacute;: Được phụ cấp tiền xăng, tiền nh&agrave; nghỉ, tiền ti&ecirc;u x&agrave;i&hellip;</span></span></li>\r\n<li style=\"text-align: justify;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif; font-size: 15px;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif;\">BHXH, BHYT, BHTN theo quy định của Nh&agrave; nước</span></span></li>\r\n</ul>\r\n<p style=\"text-align: justify;\">&nbsp;</p>\r\n<p style=\"text-align: justify;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif; font-size: 15px;\"><strong><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif;\">CHẾ ĐỘ Đ&Agrave;O TẠO:</span></strong></span></p>\r\n<ul style=\"text-align: justify;\">\r\n<li style=\"text-align: justify;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif; font-size: 15px;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif;\">Kỹ năng giao tiếp, thuyết phục kh&aacute;ch h&agrave;ng, nghiệp vụ phần mềm.</span></span></li>\r\n<li style=\"text-align: justify;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif; font-size: 15px;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif;\">C&aacute;c nghiệp vụ quản l&yacute; (t&agrave;i ch&iacute;nh kế to&aacute;n, quản trị doanh nghiệp, h&agrave;nh ch&iacute;nh c&ocirc;ng, quản l&yacute; trường học, quản l&yacute; bệnh viện...).</span></span></li>\r\n<li style=\"text-align: justify;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif; font-size: 15px;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif;\">Ứng dụng phần mềm trong c&ocirc;ng t&aacute;c quản l&yacute; trong c&aacute;c lĩnh vực c&ocirc;ng nghệ th&ocirc;ng tin.</span></span></li>\r\n<li style=\"text-align: justify;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif; font-size: 15px;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif;\">Tin học.</span></span></li>\r\n</ul>\r\n<p style=\"text-align: justify;\">&nbsp;</p>\r\n<p style=\"text-align: justify;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif; font-size: 15px;\"><span style=\"font-family: Roboto, Helvetica, Verdana, Arial, sans-serif;\"><strong>Địa chỉ:</strong> 36 Dương Hiến Quyền, Phường Bắc Nha Trang, Tỉnh Kh&aacute;nh H&ograve;a</span></span></p>"
+            }
+        ],
+        "recruitment_process_original": [],
+        "job_category_id": 1,
+        "promotions": []
+    }
+]

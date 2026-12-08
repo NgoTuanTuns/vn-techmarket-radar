@@ -1,0 +1,158 @@
+[
+    {
+        "absolute_url": "https://job-boards.greenhouse.io/agoda/jobs/8080914",
+        "data_compliance": [
+            {
+                "type": "gdpr",
+                "requires_consent": false,
+                "requires_processing_consent": false,
+                "requires_retention_consent": false,
+                "retention_period": null,
+                "demographic_data_consent_applies": false
+            }
+        ],
+        "internal_job_id": 3500924,
+        "location": {
+            "name": "Ho Chi Minh City, Vietnam"
+        },
+        "metadata": [
+            {
+                "id": 7640309,
+                "name": "Sub Department",
+                "value": "Supply Market Operations",
+                "value_type": "single_select"
+            },
+            {
+                "id": 55461,
+                "name": "Visa sponsored",
+                "value": false,
+                "value_type": "yes_no"
+            }
+        ],
+        "id": 8080914,
+        "updated_at": "2026-12-03T04:14:30-05:00",
+        "requisition_id": "6431",
+        "title": "Account Manager, Vietnam Based",
+        "company_name": "Agoda",
+        "first_published": "2026-07-31T00:51:51-04:00",
+        "language": "en",
+        "application_deadline": null
+    },
+    {
+        "absolute_url": "https://job-boards.greenhouse.io/agoda/jobs/8401692",
+        "data_compliance": [
+            {
+                "type": "gdpr",
+                "requires_consent": false,
+                "requires_processing_consent": false,
+                "requires_retention_consent": false,
+                "retention_period": null,
+                "demographic_data_consent_applies": false
+            }
+        ],
+        "internal_job_id": 3625804,
+        "location": {
+            "name": "Ho Chi Minh City, Ho Chi Minh, Vietnam"
+        },
+        "metadata": [
+            {
+                "id": 7640309,
+                "name": "Sub Department",
+                "value": "Supply Global Verticals",
+                "value_type": "single_select"
+            },
+            {
+                "id": 55461,
+                "name": "Visa sponsored",
+                "value": true,
+                "value_type": "yes_no"
+            }
+        ],
+        "id": 8401692,
+        "updated_at": "2026-12-03T04:15:07-05:00",
+        "requisition_id": "6730",
+        "title": "Regional Manager, Regional Management Office",
+        "company_name": "Agoda",
+        "first_published": "2026-11-24T00:28:40-05:00",
+        "language": "en",
+        "application_deadline": null
+    },
+    {
+        "absolute_url": "https://job-boards.greenhouse.io/agoda/jobs/8324060",
+        "data_compliance": [
+            {
+                "type": "gdpr",
+                "requires_consent": false,
+                "requires_processing_consent": false,
+                "requires_retention_consent": false,
+                "retention_period": null,
+                "demographic_data_consent_applies": false
+            }
+        ],
+        "internal_job_id": 3598447,
+        "location": {
+            "name": "Ho Chi Minh City, Vietnam"
+        },
+        "metadata": [
+            {
+                "id": 7640309,
+                "name": "Sub Department",
+                "value": "Supply Market Operations",
+                "value_type": "single_select"
+            },
+            {
+                "id": 55461,
+                "name": "Visa sponsored",
+                "value": false,
+                "value_type": "yes_no"
+            }
+        ],
+        "id": 8324060,
+        "updated_at": "2026-12-03T04:14:54-05:00",
+        "requisition_id": "6649",
+        "title": "Strategic Account Manager (Ho Chi Minh)",
+        "company_name": "Agoda",
+        "first_published": "2026-11-01T21:36:18-05:00",
+        "language": "en",
+        "application_deadline": null
+    },
+    {
+        "absolute_url": "https://job-boards.greenhouse.io/agoda/jobs/8203458",
+        "data_compliance": [
+            {
+                "type": "gdpr",
+                "requires_consent": false,
+                "requires_processing_consent": false,
+                "requires_retention_consent": false,
+                "retention_period": null,
+                "demographic_data_consent_applies": false
+            }
+        ],
+        "internal_job_id": 3550445,
+        "location": {
+            "name": "Ho Chi Minh, Vietnam"
+        },
+        "metadata": [
+            {
+                "id": 7640309,
+                "name": "Sub Department",
+                "value": "Supply Market Operations",
+                "value_type": "single_select"
+            },
+            {
+                "id": 55461,
+                "name": "Visa sponsored",
+                "value": false,
+                "value_type": "yes_no"
+            }
+        ],
+        "id": 8203458,
+        "updated_at": "2026-12-03T04:14:39-05:00",
+        "requisition_id": "6544",
+        "title": "Supply Specialist- Vietnam Based",
+        "company_name": "Agoda",
+        "first_published": "2026-09-21T05:02:05-04:00",
+        "language": "en",
+        "application_deadline": null
+    }
+]
