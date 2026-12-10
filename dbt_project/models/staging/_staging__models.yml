@@ -1,0 +1,16 @@
+version: 2
+
+models:
+  - name: stg_vietnamworks
+    description: "Cleaned staging model for VietnamWorks IT job postings from MinIO Bronze."
+    columns:
+      - name: source_job_id
+        tests:
+          - not_null
+          - unique
+      - name: raw_job_title
+        tests:
+          - not_null
+      - name: raw_company_name
+        tests:
+          - not_null

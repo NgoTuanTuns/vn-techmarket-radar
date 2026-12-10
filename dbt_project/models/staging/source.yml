@@ -1,0 +1,8 @@
+version: 2
+
+sources:
+  - name: bronze
+    meta:
+      external_location: "read_parquet('s3://vn-techmarket-lakehouse/bronze/source={name}/dt=*/jobs.parquet', hive_partitioning=true)"
+    tables:
+      - name: vietnamworks
