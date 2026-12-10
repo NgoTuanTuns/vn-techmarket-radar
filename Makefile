@@ -1,8 +1,8 @@
 .PHONY: up down lint test ingest dbt
 up:
-	docker compose -f docker/docker-compose.yml up -d
+	docker compose -f docker-compose.yml up -d
 down:
-	docker compose -f docker/docker-compose.yml down
+	docker compose -f docker-compose.yml down
 lint:
 	uv run ruff check .
 test:
