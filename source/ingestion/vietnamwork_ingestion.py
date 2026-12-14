@@ -1,15 +1,12 @@
-import io
-import os
+import time
 from datetime import UTC, datetime
 from typing import Any
 
-import boto3
 import httpx
-import pyarrow as pa
-import pyarrow.parquet as pq
-from dotenv import load_dotenv
-from pydantic import BaseModel, ConfigDict, Field, ValidationError, field_validator
+from pydantic import BaseModel, ConfigDict, Field, field_validator
 from tenacity import retry, stop_after_attempt, wait_exponential
+
+from source.ingestion.base import BaseExtractor
 
 
 class VietnamWorksModel(BaseModel):
@@ -84,80 +81,60 @@ class VietnamWorksModel(BaseModel):
         ]
 
 
-@retry(stop=stop_after_attempt(3), wait=wait_exponential(multiplier=2, min=2, max=10))
-def fetch_jobs(url: str, payload: dict) -> list[dict]:
-    with httpx.Client(
-        timeout=15.0, headers={"User-Agent": "vn-techmarket-radar/0.1"}
-    ) as client:
-        resp = client.post(url, json=payload)
-        resp.raise_for_status()
-        return resp.json()["data"]
-
-
-def validate_jobs(raw_jobs: list[dict]) -> tuple[list[dict], list[dict]]:
-    valid_rows: list[dict] = []
-    bad_rows: list[dict] = []
-    for item in raw_jobs:
-        try:
-            job = VietnamWorksModel.model_validate(item)
-            valid_rows.append(job.model_dump())
-        except ValidationError as e:
-            bad_rows.append({"raw": item, "failure_reason": str(e)})
-    return valid_rows, bad_rows
-
-
-def send_to_s3(
-    endpoint_url: str,
-    aws_access_key_id: str,
-    aws_secret_access_key: str,
-    valid_rows: list[dict],
-):
-    if not valid_rows:
-        return
-
-    table = pa.Table.from_pylist(valid_rows)
-    buffer = io.BytesIO()
-    pq.write_table(table, buffer)
-    buffer.seek(0)
-
-    s3 = boto3.client(
-        "s3",
-        endpoint_url=endpoint_url,
-        aws_access_key_id=aws_access_key_id,
-        aws_secret_access_key=aws_secret_access_key,
+class VietnamWorkIngestion(BaseExtractor):
+    @retry(
+        stop=stop_after_attempt(3), wait=wait_exponential(multiplier=2, min=2, max=10)
     )
+    def fetch_jobs(
+        self, url: str, hits_per_page: int = 50, max_pages: int = 50
+    ) -> list[dict]:
+        all_jobs: list[dict] = []
+        seen_ids: set[int] = set()
+        with httpx.Client(
+            timeout=15.0, headers={"User-Agent": "vn-techmarket-radar/0.1"}
+        ) as client:
+            for page in range(max_pages):
+                payload = {
+                    "userId": 0,
+                    "query": "",
+                    "filter": [
+                        {
+                            "field": "jobFunction",
+                            "value": '[{"parentId":5,"childrenIds":[-1]}]',
+                        }
+                    ],
+                    "hitsPerPage": hits_per_page,
+                    "page": page,
+                }
+                resp = client.post(url, json=payload)
+                resp.raise_for_status()
+                body = resp.json()
 
-    today = datetime.now(UTC).strftime("%Y-%m-%d")
-    s3.put_object(
-        Bucket="vn-techmarket-lakehouse",
-        Key=f"bronze/source=vietnamworks/dt={today}/jobs.parquet",
-        Body=buffer.getvalue(),
-    )
+                batch = body.get("data", [])
+                if not batch:
+                    break
+
+                for job in batch:
+                    job_id = job.get("jobId")
+                    if job_id not in seen_ids:
+                        seen_ids.add(job_id)
+                        all_jobs.append(job)
+
+                nb_pages = body.get("meta", {}).get("nbPages")
+                if len(batch) < hits_per_page or (
+                    nb_pages is not None and page + 1 >= nb_pages
+                ):
+                    break
+
+                time.sleep(1.5)
+        return all_jobs
 
 
 if __name__ == "__main__":
-    load_dotenv()
-
-    endpoint_url = os.getenv("MINIO_ENDPOINT", "http://localhost:9000")
-    aws_access_key_id = os.getenv("MINIO_ROOT_USER", "minioadmin")
-    aws_secret_access_key = os.getenv("MINIO_ROOT_PASSWORD", "minioadmin123")
-    bucket = os.getenv("MINIO_BUCKET", "vn-techmarket-lakehouse")
-
-    payload = {
-        "userId": 0,
-        "query": "",
-        "filter": [
-            {"field": "jobFunction", "value": '[{"parentId":5,"childrenIds":[-1]}]'}
-        ],
-        "hitsPerPage": 50,
-        "page": 0,
-    }
-
-    raws = fetch_jobs(
-        url="https://ms.vietnamworks.com/job-search/v1.0/search", payload=payload
-    )
-    vj, bj = validate_jobs(raws)
-    send_to_s3(
-        "http://localhost:9000", aws_access_key_id, aws_secret_access_key, valid_rows=vj
+    vni = VietnamWorkIngestion("vietnamworks", VietnamWorksModel)
+    raws = vni.fetch_jobs(url="https://ms.vietnamworks.com/job-search/v1.0/search")
+    vj, bj = vni.validate_jobs(raws)
+    vni.send_to_s3(
+        valid_jobs=vj,
     )
     print(f"Uploaded {len(vj)} jobs to MinIO! (Quarantined: {len(bj)})")
