@@ -3,7 +3,7 @@ from datetime import UTC, datetime
 from typing import Any
 
 import httpx
-from pydantic import BaseModel, Field, field_validator
+from pydantic import BaseModel, ConfigDict, Field, field_validator
 from tenacity import retry, stop_after_attempt, wait_exponential
 
 from source.ingestion.base import BaseExtractor
@@ -12,6 +12,7 @@ TECH_CATEGORIES = ["software-dev", "data", "devops"]
 
 
 class RemotiveModel(BaseModel):
+    model_config = ConfigDict(extra="ignore", populate_by_name=True)
     source_name: str = "Remotive"
     ingested_at_utc: datetime = Field(default_factory=lambda: datetime.now(UTC))
     id: int
