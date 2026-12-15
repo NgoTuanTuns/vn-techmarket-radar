@@ -61,9 +61,7 @@ if __name__ == "__main__":
     url = "https://remotive.com/api/remote-jobs"
     ri = RemotiveIngestion("remotive", RemotiveModel)
     raw_jobs = ri.fetch_jobs(url, TECH_CATEGORIES)
-    valid_jobs, bad_jobs = ri.validate_jobs(raw_jobs=raw_jobs)
-    ri.send_to_s3(
-        valid_jobs=valid_jobs,
-    )
-
-    print(f"Uploaded {len(valid_jobs)} jobs to MinIO! (Quarantined: {len(bad_jobs)})")
+    vj, bj = ri.validate_jobs(raw_jobs=raw_jobs)
+    ri.send_to_s3(vj, layer="bronze")
+    ri.send_to_s3(bj, layer="quarantine")
+    print(f"Uploaded {len(vj)} jobs to MinIO! (Quarantined: {len(bj)})")

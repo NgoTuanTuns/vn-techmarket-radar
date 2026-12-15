@@ -134,7 +134,6 @@ if __name__ == "__main__":
     vni = VietnamWorkIngestion("vietnamworks", VietnamWorksModel)
     raws = vni.fetch_jobs(url="https://ms.vietnamworks.com/job-search/v1.0/search")
     vj, bj = vni.validate_jobs(raws)
-    vni.send_to_s3(
-        valid_jobs=vj,
-    )
+    vni.send_to_s3(vj, layer="bronze")
+    vni.send_to_s3(bj, layer="quarantine")
     print(f"Uploaded {len(vj)} jobs to MinIO! (Quarantined: {len(bj)})")

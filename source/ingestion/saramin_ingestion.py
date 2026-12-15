@@ -159,6 +159,6 @@ if __name__ == "__main__":
     raw_jobs = si.fetch_jobs(SARAMIN_URL, 50)
 
     vj, bj = si.validate_jobs(raw_jobs)
-    si.send_to_s3(vj)
-
+    si.send_to_s3(vj, layer="bronze")
+    si.send_to_s3(bj, layer="quarantine")
     print(f"Uploaded {len(vj)} jobs to MinIO! (Quarantined: {len(bj)})")
