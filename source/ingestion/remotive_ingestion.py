@@ -13,7 +13,7 @@ TECH_CATEGORIES = ["software-dev", "data", "devops"]
 
 class RemotiveModel(BaseModel):
     model_config = ConfigDict(extra="ignore", populate_by_name=True)
-    source_name: str = "Remotive"
+    source_name: str = "remotive"
     ingested_at_utc: datetime = Field(default_factory=lambda: datetime.now(UTC))
     id: int
     title: str
@@ -29,8 +29,15 @@ class RemotiveModel(BaseModel):
 
     @field_validator("company_name", mode="before")
     @classmethod
-    def company_name_validator(cls, v: Any) -> Any:
+    def strip_company(cls, v: Any) -> Any:
         return v.strip() if isinstance(v, str) else v
+
+    @field_validator("publication_date", mode="after")
+    @classmethod
+    def parse_remotive_datetime(cls, v: Any) -> Any:
+        if v is None:
+            return None
+        return v.astimezone(UTC) if v.tzinfo else v.replace(tzinfo=UTC)
 
 
 class RemotiveIngestion(BaseExtractor):
@@ -39,7 +46,7 @@ class RemotiveIngestion(BaseExtractor):
     )
     def fetch_jobs(self, url: str, category: list[str]) -> list[dict]:
         jobs: list[dict] = []
-        seen_ids: list[str] = []
+        seen_jobs: set[int] = set()
         with httpx.Client(
             timeout=15.0, headers={"User-Agent": "vn-techmarket-radar/0.1"}
         ) as client:
@@ -49,9 +56,9 @@ class RemotiveIngestion(BaseExtractor):
 
                 batch = resp.json().get("jobs", [])
                 for job in batch:
-                    id = job.get("id")
-                    if id not in seen_ids:
-                        seen_ids.append(id)
+                    job_id = job.get("id")
+                    if job_id not in seen_jobs:
+                        seen_jobs.add(job_id)
                         jobs.append(job)
                 time.sleep(1.5)
         return jobs

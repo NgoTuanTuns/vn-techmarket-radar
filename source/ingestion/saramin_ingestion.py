@@ -62,10 +62,10 @@ class SaraminModel(BaseModel):
         validation_alias=AliasPath("published", "datetime")
     )
     expires_datetime: datetime | None = Field(
-        validation_alias=AliasPath("expires", "datetime")
+        default=None, validation_alias=AliasPath("expires", "datetime")
     )
     refreshed_datetime: datetime | None = Field(
-        validation_alias=AliasPath("refreshed", "datetime")
+        default=None, validation_alias=AliasPath("refreshed", "datetime")
     )
 
     @field_validator("company_display_name", mode="before")
@@ -76,7 +76,7 @@ class SaraminModel(BaseModel):
     @field_validator("salary_is_negotiable", mode="before")
     @classmethod
     def parse_negotiable(cls, v: Any) -> Any:
-        return str(v) == "1" if v is not None else False
+        return str(v) == "1" if v is not None else True
 
     @field_validator("benefits_v2", mode="before")
     @classmethod

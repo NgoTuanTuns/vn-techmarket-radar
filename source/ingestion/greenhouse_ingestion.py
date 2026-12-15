@@ -31,7 +31,7 @@ class GreenhouseModel(BaseModel):
 
     @field_validator("company_name", mode="before")
     @classmethod
-    def strip_name(cls, v: Any) -> Any:
+    def strip_company(cls, v: Any) -> Any:
         return v.strip() if isinstance(v, str) else ""
 
     @field_validator("metadata", mode="before")

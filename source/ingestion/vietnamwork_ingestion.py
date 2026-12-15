@@ -11,33 +11,27 @@ from source.ingestion.base import BaseExtractor
 
 class VietnamWorksModel(BaseModel):
     model_config = ConfigDict(extra="ignore", populate_by_name=True)
-
     source_name: str = "vietnamworks"
     ingested_at_utc: datetime = Field(default_factory=lambda: datetime.now(UTC))
-
     job_id: int = Field(alias="jobId")
     job_title: str = Field(alias="jobTitle")
     job_url: str = Field(alias="jobUrl")
     company_id: int | None = Field(default=None, alias="companyId")
     company_name: str = Field(alias="companyName")
-
     is_salary_visible: bool = Field(default=False, alias="isSalaryVisible")
     salary_min: int | None = Field(default=None, alias="salaryMin")
     salary_max: int | None = Field(default=None, alias="salaryMax")
     salary_currency: str | None = Field(default=None, alias="salaryCurrency")
     pretty_salary: str | None = Field(default=None, alias="prettySalary")
-
     working_locations: list[str] = Field(default_factory=list, alias="workingLocations")
     skills: list[str] = Field(default_factory=list, alias="skills")
     job_level: str | None = Field(default=None, alias="jobLevel")
     years_of_experience: int | None = Field(default=None, alias="yearsOfExperience")
     job_description: str | None = Field(default=None, alias="jobDescription")
     job_requirement: str | None = Field(default=None, alias="jobRequirement")
-
     created_on: datetime = Field(alias="createdOn")
     approved_on: datetime | None = Field(default=None, alias="approvedOn")
     expired_on: datetime | None = Field(default=None, alias="expiredOn")
-
     is_reposted: bool = Field(default=False, alias="isReposted")
     is_refresh_job: bool = Field(default=False, alias="isRefreshJob")
     refresh_info: list[str] = Field(default_factory=list, alias="refreshInfo")
@@ -79,6 +73,13 @@ class VietnamWorksModel(BaseModel):
             for r in v
             if isinstance(r, dict) and r.get("refreshOn")
         ]
+
+    @field_validator("created_on", "approved_on", "expired_on", mode="after")
+    @classmethod
+    def parse_vietnamworks_datetime(cls, v: Any) -> Any:
+        if v is None:
+            return None
+        return v.astimezone(UTC) if v.tzinfo else v.replace(tzinfo=UTC)
 
 
 class VietnamWorkIngestion(BaseExtractor):
