@@ -6,3 +6,7 @@ sources:
       external_location: "read_parquet('s3://vn-techmarket-lakehouse/bronze/source={name}/dt=*/jobs.parquet', hive_partitioning=true)"
     tables:
       - name: vietnamworks
+      - name: remotive
+      - name: saramin
+      - name: greenhouse_ats
+      - name: smartrecruiters_ats

@@ -1,0 +1,139 @@
+skill_name,skill_category,aliases
+Python,Language,python|python3
+SQL,Language,sql|t-sql|tsql|pl/sql|plsql
+Java,Language,java|java 8|java 11|java 17|java 21
+JavaScript,Language,javascript|js|es6|ecmascript
+TypeScript,Language,typescript|ts
+Golang,Language,golang|go lang|go developer
+Rust,Language,rust|rustlang
+C++,Language,c++|cpp|c/c++
+C#,Language,c#|csharp|c sharp
+PHP,Language,php|php8
+Ruby,Language,ruby
+Kotlin,Language,kotlin
+Swift,Language,swift
+Scala,Language,scala
+R,Language,r programming|r language|rstudio
+Bash/Shell,Language,bash|shell script|shell scripting
+dbt,Data Engineering,dbt|dbt core|dbt cloud|dbt-core
+Apache Airflow,Data Engineering,airflow|apache airflow
+Apache Spark,Data Engineering,spark|pyspark|apache spark|spark sql
+Apache Kafka,Data Engineering,kafka|apache kafka|kafka connect
+Redpanda,Data Engineering,redpanda
+Apache Flink,Data Engineering,flink|apache flink
+DuckDB,Data Engineering,duckdb
+Snowflake,Data Engineering,snowflake
+BigQuery,Data Engineering,bigquery|google bigquery|bq
+Databricks,Data Engineering,databricks
+Amazon Redshift,Data Engineering,redshift|aws redshift|amazon redshift
+ClickHouse,Data Engineering,clickhouse
+Apache Iceberg,Data Engineering,iceberg|apache iceberg
+Delta Lake,Data Engineering,delta lake|deltalake
+Dagster,Data Engineering,dagster
+Prefect,Data Engineering,prefect
+MinIO,Data Engineering,minio
+Hadoop,Data Engineering,hadoop|hdfs
+Apache Hive,Data Engineering,hive|apache hive
+Trino/Presto,Data Engineering,trino|presto|prestodb
+Informatica,Data Engineering,informatica
+SSIS,Data Engineering,ssis|sql server integration services
+Talend,Data Engineering,talend
+Pentaho,Data Engineering,pentaho
+Great Expectations,Data Engineering,great expectations
+Soda Core,Data Engineering,soda core|soda-core
+ETL/ELT,Data Engineering,etl|elt|data pipeline|data warehousing|data warehouse
+Power BI,Analytics & BI,power bi|powerbi|dax|power query
+Tableau,Analytics & BI,tableau
+Looker,Analytics & BI,looker|looker studio|google data studio
+Metabase,Analytics & BI,metabase
+Apache Superset,Analytics & BI,superset|apache superset
+Excel,Analytics & BI,excel|ms excel|microsoft excel|google sheets
+Google Analytics,Analytics & BI,google analytics|ga4
+Mixpanel,Analytics & BI,mixpanel
+Amplitude,Analytics & BI,amplitude
+A/B Testing,Analytics & BI,a/b testing|ab testing|experimentation
+PyTorch,AI & Machine Learning,pytorch|torch
+TensorFlow,AI & Machine Learning,tensorflow|keras
+Scikit-learn,AI & Machine Learning,scikit-learn|sklearn
+LangChain,AI & Machine Learning,langchain|langgraph
+LLM/GenAI,AI & Machine Learning,llm|llms|genai|generative ai|ai agent|agentic ai
+RAG,AI & Machine Learning,rag|retrieval augmented generation|retrieval-augmented generation
+OpenAI API,AI & Machine Learning,openai|chatgpt api|gpt-4
+Hugging Face,AI & Machine Learning,hugging face|huggingface|transformers
+Computer Vision,AI & Machine Learning,computer vision|opencv|yolo
+NLP,AI & Machine Learning,nlp|natural language processing
+MLflow,AI & Machine Learning,mlflow
+Kubeflow,AI & Machine Learning,kubeflow
+Pandas,AI & Machine Learning,pandas
+NumPy,AI & Machine Learning,numpy
+Polars,AI & Machine Learning,polars
+MLOps,AI & Machine Learning,mlops
+PostgreSQL,Database,postgresql|postgres|psql
+MySQL,Database,mysql|mariadb
+SQL Server,Database,sql server|mssql|ms sql|microsoft sql server
+Oracle DB,Database,oracle db|oracle database|oracle sql
+MongoDB,Database,mongodb|mongo
+Redis,Database,redis
+Elasticsearch,Database,elasticsearch|elastic search|elk|opensearch
+Cassandra,Database,cassandra|apache cassandra
+DynamoDB,Database,dynamodb|amazon dynamodb
+Neo4j,Database,neo4j
+Firebase,Database,firebase|firestore
+Node.js,Backend,node.js|nodejs|node js
+FastAPI,Backend,fastapi
+Django,Backend,django
+Flask,Backend,flask
+Spring Boot,Backend,spring boot|springboot|spring framework|spring mvc
+.NET,Backend,.net|dotnet|.net core|asp.net|asp.net core|asp.net mvc
+NestJS,Backend,nestjs|nest.js
+Express.js,Backend,express.js|expressjs
+Laravel,Backend,laravel
+Ruby on Rails,Backend,ruby on rails|rails
+GraphQL,Backend,graphql
+REST API,Backend,rest api|restful|restful api|rest
+gRPC,Backend,grpc
+Microservices,Backend,microservices|microservice
+RabbitMQ,Backend,rabbitmq
+React,Frontend & Mobile,react|reactjs|react.js
+Next.js,Frontend & Mobile,next.js|nextjs
+Vue.js,Frontend & Mobile,vue|vuejs|vue.js|nuxt
+Angular,Frontend & Mobile,angular|angularjs
+Tailwind CSS,Frontend & Mobile,tailwind|tailwindcss|tailwind css
+HTML/CSS,Frontend & Mobile,html|css|html5|css3|html & css|sass|scss
+React Native,Frontend & Mobile,react native
+Flutter,Frontend & Mobile,flutter|dart
+iOS,Frontend & Mobile,ios|xcode|swiftui
+Android,Frontend & Mobile,android|jetpack compose
+AWS,Cloud & DevOps,aws|amazon web services|ec2|s3|aws lambda|eks|glue|emr
+GCP,Cloud & DevOps,gcp|google cloud|google cloud platform
+Azure,Cloud & DevOps,azure|microsoft azure|azure data factory|adf|synapse
+Docker,Cloud & DevOps,docker|docker compose|dockerfile
+Kubernetes,Cloud & DevOps,kubernetes|k8s
+Terraform,Cloud & DevOps,terraform|iac
+Ansible,Cloud & DevOps,ansible
+Jenkins,Cloud & DevOps,jenkins
+GitHub Actions,Cloud & DevOps,github actions
+GitLab CI,Cloud & DevOps,gitlab ci|gitlab ci/cd
+Linux,Cloud & DevOps,linux|ubuntu|centos|debian|unix
+Nginx,Cloud & DevOps,nginx
+Prometheus,Cloud & DevOps,prometheus
+Grafana,Cloud & DevOps,grafana
+Datadog,Cloud & DevOps,datadog
+Helm,Cloud & DevOps,helm
+ArgoCD,Cloud & DevOps,argocd|argo cd
+CI/CD,Cloud & DevOps,ci/cd|cicd
+Selenium,QA & Testing,selenium
+Cypress,QA & Testing,cypress
+Playwright,QA & Testing,playwright
+Appium,QA & Testing,appium
+JMeter,QA & Testing,jmeter
+Postman,QA & Testing,postman
+Automation Testing,QA & Testing,automation testing|qa automation|test automation
+Cybersecurity,Security & Enterprise,cybersecurity|information security|infosec|it security|pentest|penetration testing|siem|soc
+SAP,Security & Enterprise,sap|sap fico|sap s/4hana|sap s4/hana|sap co|sap mm|sap sd|sap erp
+Salesforce,Security & Enterprise,salesforce|apex
+Odoo,Security & Enterprise,odoo
+ERP,Security & Enterprise,erp|netsuite
+Git,Tools & Process,git|github|gitlab|bitbucket
+Jira,Tools & Process,jira|confluence
+Agile/Scrum,Tools & Process,agile|scrum|kanban
