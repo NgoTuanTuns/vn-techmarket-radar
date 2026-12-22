@@ -1,21 +1,14 @@
 import hashlib
 import re
-import sys
-from pathlib import Path
 
 import pyarrow as pa
 
-ROOT_DIR = next(
-    p for p in (Path.cwd(), *Path.cwd().parents) if (p / "pyproject.toml").exists()
-)
-if str(ROOT_DIR) not in sys.path:
-    sys.path.insert(0, str(ROOT_DIR))
-from source.utils.vn_location_normalizer import (  # noqa: E402
+from source.utils.vn_location_normalizer import (
     location_normalizer,
     no_accent_vietnamese,
 )
-from source.utils.vn_salary_normalizer import load_fx_rates, salary_normalizer  # noqa: E402
-from source.utils.vn_skill_extractor import load_taxonomy, skill_extractor  # noqa: E402
+from source.utils.vn_salary_normalizer import salary_normalizer
+from source.utils.vn_skill_extractor import compile_taxonomy_rows, skill_extractor
 
 LEGAL_TERMS_RE = re.compile(
     r"\b(?:chi nhanh|cong ty co phan|cong ty tnhh|cong ty|cty cp|cty tnhh|"
@@ -221,10 +214,11 @@ def model(dbt, session):
     for ref in stg_ref:
         rows.extend(ref.to_arrow_table().to_pylist())
 
-    dbt.ref("fx_rates")
-    fx_rates = load_fx_rates(ROOT_DIR / "dbt_project" / "seeds" / "fx_rates.csv")
-    dbt.ref("skills_taxonomy")
-    taxonomy = load_taxonomy(ROOT_DIR / "dbt_project" / "seeds" / "skills_taxonomy.csv")
+    fx_rows = dbt.ref("fx_rates").to_arrow_table().to_pylist()
+    fx_rates = {r["currency_code"]: float(r["rate_to_vnd"]) for r in fx_rows}
+
+    taxonomy_rows = dbt.ref("skills_taxonomy").to_arrow_table().to_pylist()
+    taxonomy = compile_taxonomy_rows(taxonomy_rows)
 
     for row in rows:
         city_norm, market_segment = location_normalizer(
