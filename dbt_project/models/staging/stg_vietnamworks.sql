@@ -7,26 +7,26 @@ cleaned as (
         source_name,
         cast(job_id as varchar) as source_job_id,
         trim(job_title) as raw_job_title,
-        job_url,
-        cast(company_id as varchar) as source_company_id,
         trim(company_name) as raw_company_name,
+        array_to_string(working_locations, ', ') as raw_locations,
+        job_url,
+        cast(null as varchar) as raw_work_mode,
         is_salary_visible as is_salary_disclosed,
         case
             when is_salary_visible and salary_min > 0
             then salary_min
-            else null
-        end as salary_min,
+            else cast(null as bigint)
+        end as raw_salary_min,
         case
             when is_salary_visible and salary_max > 0
             then salary_max
-            else null
-        end as salary_max,
-        salary_currency,
-        pretty_salary,
-        working_locations,
-        skills,
-        job_level,
-        years_of_experience,
+            else cast(null as bigint)
+        end as raw_salary_max,
+        salary_currency as raw_salary_currency,
+        pretty_salary as raw_salary_text,
+        skills as raw_skills,
+        trim(concat_ws(' ', coalesce(job_description, ''), coalesce(job_requirement, ''))) as raw_description,
+        job_level as raw_job_level,
         created_on as posted_at_utc,
         expired_on as expired_at_utc,
         is_reposted,

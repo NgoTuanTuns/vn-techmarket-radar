@@ -14,3 +14,55 @@ models:
       - name: raw_company_name
         tests:
           - not_null
+  - name: stg_remotive
+    description: "Cleaned staging model for Remotive IT job postings from MinIO Bronze."
+    columns:
+      - name: source_job_id
+        tests:
+          - not_null
+          - unique
+      - name: raw_job_title
+        tests:
+          - not_null
+      - name: raw_company_name
+        tests:
+          - not_null
+  - name: stg_saramin
+    description: "Cleaned staging model for Saramin IT job postings from MinIO Bronze."
+    columns:
+      - name: source_job_id
+        tests:
+          - not_null
+          - unique
+      - name: raw_job_title
+        tests:
+          - not_null
+      - name: raw_company_name
+        tests:
+          - not_null
+  - name: stg_greenhouse_ats
+    description: "Cleaned staging model for Greenhouse ATS IT job postings from MinIO Bronze."
+    columns:
+      - name: source_job_id
+        tests:
+          - not_null
+          - unique
+      - name: raw_job_title
+        tests:
+          - not_null
+      - name: raw_company_name
+        tests:
+          - not_null
+  - name: stg_smartrecruiters_ats
+    description: "Cleaned staging model for SmartRecruiters ATS IT job postings from MinIO Bronze."
+    columns:
+      - name: source_job_id
+        tests:
+          - not_null
+          - unique
+      - name: raw_job_title
+        tests:
+          - not_null
+      - name: raw_company_name
+        tests:
+          - not_null

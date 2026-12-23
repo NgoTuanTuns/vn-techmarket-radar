@@ -1,0 +1,38 @@
+version: 2
+
+models:
+  - name: int_jobs_deduped
+    columns:
+      - name: job_snapshot_id
+        tests:
+          - not_null
+          - unique
+      - name: job_fingerprint
+        tests:
+          - not_null
+      - name: snapshot_date
+        tests:
+          - not_null
+      - name: title_normalized
+        tests:
+          - not_null
+      - name: company_name_normalized
+        tests:
+          - not_null
+      - name: city_normalized
+        tests:
+          - accepted_values:
+              values:
+                ["Ho Chi Minh", "Hanoi", "Da Nang", "Remote_Global", "Other"]
+      - name: market_segment
+        tests:
+          - accepted_values:
+              values: ["VN_Onsite_Hybrid", "VN_Remote", "Global_Remote_APAC"]
+  - name: int_job_skills
+    columns:
+      - name: job_fingerprint
+        tests:
+          - not_null
+      - name: skill_name
+        tests:
+          - not_null
