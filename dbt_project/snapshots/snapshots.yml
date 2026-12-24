@@ -1,0 +1,18 @@
+snapshots:
+  - name: snap_jobs_scd2
+    relation: ref("int_jobs_latest")
+    config:
+      schema: snapshots
+      unique_key: job_fingerprint
+      strategy: check
+      check_cols:
+        - title_normalized
+        - city_normalized
+        - market_segment
+        - salary_min_vnd_monthly
+        - salary_max_vnd_monthly
+        - is_salary_disclosed
+        - is_active_on_job_board
+        - is_active_on_ats
+      dbt_valid_to_current: "cast('9999-12-31' as timestamp)"
+      hard_deletes: invalidate
