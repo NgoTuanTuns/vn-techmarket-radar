@@ -1,0 +1,77 @@
+version: 2
+
+models:
+  - name: dim_date
+    columns:
+      - name: date_key
+        tests:
+          - unique
+          - not_null
+
+  - name: dim_location
+    columns:
+      - name: location_sk
+        tests:
+          - unique
+          - not_null
+
+  - name: dim_company
+    columns:
+      - name: company_sk
+        tests:
+          - unique
+          - not_null
+
+  - name: dim_skills
+    columns:
+      - name: skill_sk
+        tests:
+          - unique
+          - not_null
+
+  - name: dim_jobs_scd2
+    columns:
+      - name: job_sk
+        tests:
+          - unique
+          - not_null
+      - name: status
+        tests:
+          - accepted_values:
+              arguments:
+                values: ["active", "closed"]
+
+  - name: fct_job_daily_snapshot
+    columns:
+      - name: job_snapshot_id
+        tests:
+          - unique
+          - not_null
+      - name: date_key
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_date')
+                field: date_key
+      - name: job_sk
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_jobs_scd2')
+                field: job_sk
+      - name: company_sk
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_company')
+                field: company_sk
+      - name: location_sk
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_location')
+                field: location_sk
