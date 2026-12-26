@@ -24,7 +24,7 @@ select
     snap.is_salary_disclosed,
     snap.is_active_on_job_board,
     snap.is_active_on_ats,
-    cast(snap.dbt_valid_from as date) as valid_from,
+    least(cast(snap.dbt_valid_from as date), snap.snapshot_date) as valid_from,
     case
         when dbt_valid_to  = cast('9999-12-31' as datetime) then null
         else cast(snap.dbt_valid_to as date)
