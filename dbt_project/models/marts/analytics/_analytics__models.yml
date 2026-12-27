@@ -1,0 +1,33 @@
+version: 2
+
+models:
+  - name: mart_ghost_job_scores
+    columns:
+      - name: job_fingerprint
+        tests:
+          - not_null
+          - unique
+      - name: ghost_risk_score
+        tests:
+          - not_null
+      - name: job_truth_label
+        tests:
+          - accepted_values:
+              arguments:
+                values:
+                  [
+                    "Active Hiring",
+                    "Evergreen / Talent Pool",
+                    "Suspected Ghost Job",
+                    "Confirmed Zombie Job",
+                  ]
+  - name: mart_vn_salary_benchmark
+    columns:
+      - name: job_count
+        tests:
+          - not_null
+  - name: mart_tech_trends
+    columns:
+      - name: job_count
+        tests:
+          - not_null

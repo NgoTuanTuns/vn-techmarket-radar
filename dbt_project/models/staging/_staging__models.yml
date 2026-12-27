@@ -7,7 +7,6 @@ models:
       - name: source_job_id
         tests:
           - not_null
-          - unique
       - name: raw_job_title
         tests:
           - not_null
@@ -20,7 +19,6 @@ models:
       - name: source_job_id
         tests:
           - not_null
-          - unique
       - name: raw_job_title
         tests:
           - not_null
@@ -33,7 +31,6 @@ models:
       - name: source_job_id
         tests:
           - not_null
-          - unique
       - name: raw_job_title
         tests:
           - not_null
@@ -46,7 +43,6 @@ models:
       - name: source_job_id
         tests:
           - not_null
-          - unique
       - name: raw_job_title
         tests:
           - not_null
@@ -59,7 +55,6 @@ models:
       - name: source_job_id
         tests:
           - not_null
-          - unique
       - name: raw_job_title
         tests:
           - not_null

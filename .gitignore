@@ -5,6 +5,7 @@ build/
 dist/
 wheels/
 *.egg-info
+logs
 
 # Virtual environments
 .venv
@@ -16,7 +17,7 @@ wheels/
 *.parquet
 *.duckdb
 
-# Dbt
+# dbt
 dbt_project/target/
 dbt_project/logs/
 dbt_project/.user.yml
