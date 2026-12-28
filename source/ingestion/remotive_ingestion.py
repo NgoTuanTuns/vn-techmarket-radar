@@ -1,3 +1,4 @@
+import logging
 import time
 from datetime import UTC, datetime
 from typing import Any
@@ -9,6 +10,7 @@ from tenacity import retry, stop_after_attempt, wait_exponential
 from source.ingestion.base import BaseExtractor
 
 TECH_CATEGORIES = ["software-dev", "data", "devops"]
+logger = logging.getLogger(__name__)
 
 
 class RemotiveModel(BaseModel):
@@ -45,7 +47,8 @@ class RemotiveIngestion(BaseExtractor):
         stop=stop_after_attempt(3), wait=wait_exponential(multiplier=2, min=2, max=10)
     )
     def fetch_jobs(self, url: str, category: list[str]) -> list[dict]:
-        jobs: list[dict] = []
+        logger.info("[%s] Starting to fetch the jobs!", self.source_name)
+        all_jobs: list[dict] = []
         seen_jobs: set[int] = set()
         with httpx.Client(
             timeout=15.0, headers={"User-Agent": "vn-techmarket-radar/0.1"}
@@ -59,16 +62,20 @@ class RemotiveIngestion(BaseExtractor):
                     job_id = job.get("id")
                     if job_id not in seen_jobs:
                         seen_jobs.add(job_id)
-                        jobs.append(job)
+                        all_jobs.append(job)
                 time.sleep(1.5)
-        return jobs
+            logger.info("[%s] Fetched %d jobs", self.source_name, len(all_jobs))
+        return all_jobs
+
+
+def run_remotive(dt: str | None = None) -> None:
+    vni = RemotiveIngestion("remotive", RemotiveModel)
+    vni.run(url="https://remotive.com/api/remote-jobs", dt=dt, category=TECH_CATEGORIES)
 
 
 if __name__ == "__main__":
-    url = "https://remotive.com/api/remote-jobs"
-    ri = RemotiveIngestion("remotive", RemotiveModel)
-    raw_jobs = ri.fetch_jobs(url, TECH_CATEGORIES)
-    vj, bj = ri.validate_jobs(raw_jobs=raw_jobs)
-    ri.send_to_s3(vj, layer="bronze")
-    ri.send_to_s3(bj, layer="quarantine")
-    print(f"Uploaded {len(vj)} jobs to MinIO! (Quarantined: {len(bj)})")
+    logging.basicConfig(
+        level=logging.INFO,
+        format="%(asctime)s | %(levelname)-8s | %(name)s | %(message)s",
+    )
+    run_remotive()

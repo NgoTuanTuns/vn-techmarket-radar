@@ -1,3 +1,4 @@
+import logging
 import time
 from datetime import UTC, datetime
 from typing import Any
@@ -8,6 +9,8 @@ from pydantic import AliasPath, BaseModel, ConfigDict, Field, field_validator
 from tenacity import retry, stop_after_attempt, wait_exponential
 
 from source.ingestion.base import BaseExtractor
+
+logger = logging.getLogger(__name__)
 
 
 class SmartrecruitersModel(BaseModel):
@@ -68,8 +71,9 @@ class SmartrecruitersIngestion(BaseExtractor):
         stop=stop_after_attempt(3), wait=wait_exponential(multiplier=2, min=2, max=10)
     )
     def fetch_jobs(self, companies: list[str], max_pages: int = 50) -> list[dict]:
+        logger.info("[%s] Starting to fetch the jobs!", self.source_name)
         seen_jobs: set[str] = set()
-        raw_jobs: list[dict] = []
+        all_jobs: list[dict] = []
         with httpx.Client(
             timeout=15.0, headers={"User-Agent": "vn-techmarket-radar/0.1"}
         ) as client:
@@ -88,7 +92,7 @@ class SmartrecruitersIngestion(BaseExtractor):
                         job_id = job.get("id", "")
                         if job_id not in seen_jobs:
                             seen_jobs.add(job_id)
-                            raw_jobs.append(job)
+                            all_jobs.append(job)
 
                     if len(batch) < 100 or page * 100 + 100 >= body.get(
                         "totalFound", 0
@@ -96,18 +100,25 @@ class SmartrecruitersIngestion(BaseExtractor):
                         break
                     time.sleep(1.5)
                 time.sleep(1.5)
-        return raw_jobs
+            logger.info("[%s] Fetched %d jobs", self.source_name, len(all_jobs))
+        return all_jobs
+
+
+def run_smartrecruiters_ats(dt: str | None = None) -> None:
+    with open("config/vn_companies.yml", "r", encoding="utf-8") as file:
+        cfg = yaml.safe_load(file)
+    companies = [c["company_id"] for c in cfg["smartrecruiters"]]
+    vni = SmartrecruitersIngestion("smartrecruiters_ats", SmartrecruitersModel)
+    vni.run(
+        dt=dt,
+        companies=companies,
+    )
 
 
 if __name__ == "__main__":
-    with open("config/vn_companies.yml", "r", encoding="utf-8") as file:
-        cfg = yaml.safe_load(file)
+    logging.basicConfig(
+        level=logging.INFO,
+        format="%(asctime)s | %(levelname)-8s | %(name)s | %(message)s",
+    )
 
-    companies = [c["company_id"] for c in cfg["smartrecruiters"]]
-
-    sri = SmartrecruitersIngestion("smartrecruiters_ats", SmartrecruitersModel)
-    raw_jobs = sri.fetch_jobs(companies=companies)
-    vj, bj = sri.validate_jobs(raw_jobs)
-    sri.send_to_s3(vj, layer="bronze")
-    sri.send_to_s3(bj, layer="quarantine")
-    print(f"Uploaded {len(vj)} jobs to MinIO! (Quarantined: {len(bj)})")
+    run_smartrecruiters_ats()
