@@ -1,0 +1,21 @@
+table: int_jobs_deduped
+
+volume:
+  min_daily_rows: 1
+  max_drop_pct_vs_7d_avg: 60
+
+freshness:
+  timestamp_column: ingested_at_utc
+  max_age_hours: 26
+
+salary_sanity:
+  min_vnd_monthly: 2000000
+  max_vnd_monthly: 500000000
+
+required_columns:
+  - job_fingerprint
+  - title_normalized
+  - company_name_normalized
+  - city_normalized
+  - market_segment
+  - snapshot_date
