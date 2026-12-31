@@ -1,6 +1,7 @@
 import logging
 import time
 from datetime import UTC, datetime
+from pathlib import Path
 from typing import Any
 
 import httpx
@@ -104,8 +105,10 @@ class SmartrecruitersIngestion(BaseExtractor):
         return all_jobs
 
 
-def run_smartrecruiters_ats(dt: str | None = None) -> None:
-    with open("config/vn_companies.yml", "r", encoding="utf-8") as file:
+def run_smartrecruiters_ats(
+    config_path: str | Path = "config/vn_companies.yml", dt: str | None = None
+) -> None:
+    with open(config_path, "r", encoding="utf-8") as file:
         cfg = yaml.safe_load(file)
     companies = [c["company_id"] for c in cfg["smartrecruiters"]]
     vni = SmartrecruitersIngestion("smartrecruiters_ats", SmartrecruitersModel)

@@ -1,6 +1,7 @@
 import logging
 import time
 from datetime import UTC, datetime
+from pathlib import Path
 from typing import Any
 
 import httpx
@@ -94,8 +95,10 @@ class GreenhouseIngestion(BaseExtractor):
         return all_jobs
 
 
-def run_greenhouse_ats(dt: str | None = None) -> None:
-    with open("config/vn_companies.yml", encoding="utf-8") as file:
+def run_greenhouse_ats(
+    config_path: str | Path = "config/vn_companies.yml", dt: str | None = None
+) -> None:
+    with open(config_path, encoding="utf-8") as file:
         cfg = yaml.safe_load(file)
     tokens = [c["board_token"] for c in cfg["greenhouse"]]
     vni = GreenhouseIngestion("greenhouse_ats", GreenhouseModel)
