@@ -1,3 +1,4 @@
+import logging
 import time
 from datetime import UTC, datetime
 from typing import Any
@@ -7,6 +8,8 @@ from pydantic import BaseModel, ConfigDict, Field, field_validator
 from tenacity import retry, stop_after_attempt, wait_exponential
 
 from source.ingestion.base import BaseExtractor
+
+logger = logging.getLogger(__name__)
 
 
 class VietnamWorksModel(BaseModel):
@@ -89,6 +92,7 @@ class VietnamWorkIngestion(BaseExtractor):
     def fetch_jobs(
         self, url: str, hits_per_page: int = 50, max_pages: int = 50
     ) -> list[dict]:
+        logger.info("[%s] Starting to fetch the jobs!", self.source_name)
         all_jobs: list[dict] = []
         seen_ids: set[int] = set()
         with httpx.Client(
@@ -128,13 +132,18 @@ class VietnamWorkIngestion(BaseExtractor):
                     break
 
                 time.sleep(1.5)
+            logger.info("[%s] Fetched %d jobs", self.source_name, len(all_jobs))
         return all_jobs
 
 
-if __name__ == "__main__":
+def run_vietnamworks(dt: str | None = None) -> None:
     vni = VietnamWorkIngestion("vietnamworks", VietnamWorksModel)
-    raws = vni.fetch_jobs(url="https://ms.vietnamworks.com/job-search/v1.0/search")
-    vj, bj = vni.validate_jobs(raws)
-    vni.send_to_s3(vj, layer="bronze")
-    vni.send_to_s3(bj, layer="quarantine")
-    print(f"Uploaded {len(vj)} jobs to MinIO! (Quarantined: {len(bj)})")
+    vni.run(url="https://ms.vietnamworks.com/job-search/v1.0/search", dt=dt)
+
+
+if __name__ == "__main__":
+    logging.basicConfig(
+        level=logging.INFO,
+        format="%(asctime)s | %(levelname)-8s | %(name)s | %(message)s",
+    )
+    run_vietnamworks()

@@ -1,3 +1,4 @@
+import logging
 import time
 from datetime import UTC, datetime, timedelta, timezone
 from typing import Any
@@ -8,8 +9,8 @@ from tenacity import retry, stop_after_attempt, wait_exponential
 
 from source.ingestion.base import BaseExtractor
 
+logger = logging.getLogger(__name__)
 VN_TZ = timezone(timedelta(hours=7))
-SARAMIN_URL = "https://api.saramin.vn/td/v2/jobs/search/v2"
 
 
 class SaraminModel(BaseModel):
@@ -108,7 +109,8 @@ class SaraminIngestion(BaseExtractor):
         stop=stop_after_attempt(3), wait=wait_exponential(multiplier=2, min=2, max=10)
     )
     def fetch_jobs(self, url: str, max_pages: int = 50) -> list[dict]:
-        raw_jobs: list[dict] = []
+        logger.info("[%s] Starting to fetch the jobs!", self.source_name)
+        all_jobs: list[dict] = []
         seen_jobs: set[int] = set()
         with httpx.Client(
             timeout=15.0, headers={"User-Agent": "vn-techmarket-radar/0.1"}
@@ -144,21 +146,25 @@ class SaraminIngestion(BaseExtractor):
                     id = job.get("id", "")
                     if id not in seen_jobs:
                         seen_jobs.add(id)
-                        raw_jobs.append(job)
+                        all_jobs.append(job)
 
                 last_page = body.get("meta", {}).get("last_page")
                 if last_page is not None and page >= last_page:
                     break
                 time.sleep(1.5)
+            logger.info("[%s] Fetched %d jobs", self.source_name, len(all_jobs))
+        return all_jobs
 
-        return raw_jobs
+
+def run_saramin(dt: str | None = None) -> None:
+    vni = SaraminIngestion("saramin", SaraminModel)
+    vni.run(url="https://api.saramin.vn/td/v2/jobs/search/v2", dt=dt)
 
 
 if __name__ == "__main__":
-    si = SaraminIngestion("saramin", SaraminModel)
-    raw_jobs = si.fetch_jobs(SARAMIN_URL, 50)
+    logging.basicConfig(
+        level=logging.INFO,
+        format="%(asctime)s | %(levelname)-8s | %(name)s | %(message)s",
+    )
 
-    vj, bj = si.validate_jobs(raw_jobs)
-    si.send_to_s3(vj, layer="bronze")
-    si.send_to_s3(bj, layer="quarantine")
-    print(f"Uploaded {len(vj)} jobs to MinIO! (Quarantined: {len(bj)})")
+    run_saramin()

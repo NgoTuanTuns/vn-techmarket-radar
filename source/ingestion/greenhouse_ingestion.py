@@ -1,5 +1,7 @@
+import logging
 import time
 from datetime import UTC, datetime
+from pathlib import Path
 from typing import Any
 
 import httpx
@@ -8,6 +10,8 @@ from pydantic import AliasPath, BaseModel, ConfigDict, Field, field_validator
 from tenacity import retry, stop_after_attempt, wait_exponential
 
 from source.ingestion.base import BaseExtractor
+
+logger = logging.getLogger(__name__)
 
 
 class GreenhouseModel(BaseModel):
@@ -60,6 +64,7 @@ class GreenhouseIngestion(BaseExtractor):
         stop=stop_after_attempt(3), wait=wait_exponential(multiplier=2, min=2, max=10)
     )
     def fetch_jobs(self, companies: list[str]) -> list[dict]:
+        logger.info("[%s] Starting to fetch the jobs!", self.source_name)
         vn_loc: list[str] = [
             "vietnam",
             "viet nam",
@@ -70,7 +75,7 @@ class GreenhouseIngestion(BaseExtractor):
             "da nang",
             "danang",
         ]
-        raw_jobs: list[dict] = []
+        all_jobs: list[dict] = []
         with httpx.Client(
             timeout=15.0, headers={"User-Agent": "vn-techmarket-radar/0.1"}
         ) as client:
@@ -84,19 +89,25 @@ class GreenhouseIngestion(BaseExtractor):
                 for job in batch:
                     job_loc = ((job.get("location") or {}).get("name") or "").lower()
                     if any(kw in job_loc for kw in vn_loc):
-                        raw_jobs.append(job)
+                        all_jobs.append(job)
                 time.sleep(1.5)
-        return raw_jobs
+            logger.info("[%s] Fetched %d jobs", self.source_name, len(all_jobs))
+        return all_jobs
+
+
+def run_greenhouse_ats(
+    config_path: str | Path = "config/vn_companies.yml", dt: str | None = None
+) -> None:
+    with open(config_path, encoding="utf-8") as file:
+        cfg = yaml.safe_load(file)
+    tokens = [c["board_token"] for c in cfg["greenhouse"]]
+    vni = GreenhouseIngestion("greenhouse_ats", GreenhouseModel)
+    vni.run(companies=tokens, dt=dt)
 
 
 if __name__ == "__main__":
-    with open("config/vn_companies.yml", encoding="utf-8") as file:
-        cfg = yaml.safe_load(file)
-
-    tokens = [c["board_token"] for c in cfg["greenhouse"]]
-    gi = GreenhouseIngestion("greenhouse_ats", GreenhouseModel)
-    raw_jobs = gi.fetch_jobs(tokens)
-    vj, bj = gi.validate_jobs(raw_jobs)
-    gi.send_to_s3(vj, layer="bronze")
-    gi.send_to_s3(bj, layer="quarantine")
-    print(f"Uploaded {len(vj)} jobs to MinIO! (Quarantined: {len(bj)})")
+    logging.basicConfig(
+        level=logging.INFO,
+        format="%(asctime)s | %(levelname)-8s | %(name)s | %(message)s",
+    )
+    run_greenhouse_ats()
