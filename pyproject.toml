@@ -1,7 +1,7 @@
 [project]
 name = "vn-techmarket-radar"
 version = "0.1.0"
-description = "Add your description here"
+description = "This project is for detecting the suspicious jobs which not worth your time to apply"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
@@ -13,6 +13,7 @@ dependencies = [
     "pyarrow>=26.0.1",
     "pydantic>=2.14.4",
     "python-dotenv>=1.2.4",
+    "pyyaml>=6.0.4",
     "tenacity>=9.2.1",
 ]
 

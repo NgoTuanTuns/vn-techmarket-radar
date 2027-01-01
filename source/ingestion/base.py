@@ -16,11 +16,14 @@ logger = logging.getLogger(__name__)
 class BaseExtractor(ABC):
     def __init__(self, source_name: str, schema_model: type[BaseModel]):
         load_dotenv()
+        minio_password = os.getenv("MINIO_ROOT_PASSWORD")
+        if not minio_password:
+            raise ValueError("Missing MINIO_ROOT_PASSWORD in .env")
         self.s3 = boto3.client(
             "s3",
             endpoint_url=os.getenv("MINIO_ENDPOINT", "http://localhost:9000"),
             aws_access_key_id=os.getenv("MINIO_ROOT_USER", "minioadmin"),
-            aws_secret_access_key=os.getenv("MINIO_ROOT_PASSWORD", "minioadmin123"),
+            aws_secret_access_key=minio_password,
         )
         self.bucket = os.getenv("MINIO_BUCKET", "vn-techmarket-lakehouse")
         self.schema_model = schema_model
